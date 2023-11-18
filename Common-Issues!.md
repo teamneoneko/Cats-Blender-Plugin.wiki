@@ -21,4 +21,4 @@ I am looking into a solution for this issue and I hope to fix it soon.
 #### My blender has crashed, why why why?
 
 * Ensure you are using the recommended version of blender which you can see on the main page or in the readme. 
-* If your still having issues please open an issue .
+* If your still having issues please open an issue [here!](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/issues)
