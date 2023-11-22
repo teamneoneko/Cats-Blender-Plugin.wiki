@@ -1,5 +1,5 @@
 Welcome to the Cats-Blender-Plugin-Unofficial- wiki!
 
-Please see some common issues [here!](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/wiki/Common-Issues!)
+[Common Issues](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/wiki/Common-Issues!)
+[Tutorials and Resources](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/wiki/Tutorials-and-Resources)
 
-This wiki is still under construction for now please use the official cats wiki: https://github.com/absolute-quantum/cats-blender-plugin/wiki
