@@ -14,10 +14,6 @@ If you have done the above you can try:
 
 I am looking into a solution for this issue and I hope to fix it soon.
 
-#### I install pillow on material combiner, but it just keeps asking me when I restart!
-
-* install this material combiner instead: https://github.com/Grim-es/material-combiner-addon/archive/refs/heads/dev-build.zip
-
 #### My blender has crashed, why why why?
 
 * Ensure you are using the recommended version of blender which you can see on the main page or in the readme. 
