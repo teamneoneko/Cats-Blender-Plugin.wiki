@@ -1,0 +1,1 @@
+Some features may not work on blender versions below 3.6.
