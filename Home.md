@@ -1,7 +1,7 @@
 Welcome to the Cats-Blender-Plugin-Unofficial- wiki!
 
-Current Recommended version of Blender is 3.6.
-Current Supported range is 3.6 to 4.0.
+#### Current Recommended version of Blender is 3.6.
+#### Current Supported range is 3.6 to 4.0.
 
 1. [Requirements](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/wiki/Requirements)
 2. [How to Install?](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/wiki/How-to-Install%3F)
