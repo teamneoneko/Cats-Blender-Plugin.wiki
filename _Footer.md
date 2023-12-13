@@ -1,1 +1,1 @@
-Please do not report any issues for Blender version below 3.6. Cats does work for 4.0 however due to MMD Tools issues we currently will not answer issues reports for blender 4.0. 
+Please do not report any issues for Blender version below 3.6. Cats does work for 4.0 however there maybe issues.
