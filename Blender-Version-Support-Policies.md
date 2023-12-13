@@ -8,7 +8,7 @@ This is the current policy regarding the un-official cats support for blender.
 | 4.0 | The Main Branch has basic support for blender 4.0, the current Dev branch contains alot more fixes and updates. However this version will not be given priority unto MMD Tools has been fully updated and the next LTS comes out. |
 
 
-#### Older Versions of Blender.
+#### Older Versions of Blender (Do not report issues on these versions).
 
 |Version|Policy
 |--|--|
