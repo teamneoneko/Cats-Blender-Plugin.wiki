@@ -15,3 +15,7 @@ This is the current policy regarding the un-official cats support for blender.
 | 3.3, 3.4 and 3.5 | No longer supported, the last version to support these versions of blender is 0.40.0 https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/releases/tag/0.40.0 |
 | 3.2 and below | No longer supported, the last version to support these versions is 0.30.0 however this may have issues on 2.8, please use the official version of cats for 2.8. https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/releases/tag/0.30.0|
 |2.79|Even the official cats has not worked on this version of Blender properly for a long time, we do not support this version. |
+
+#### What happens when a new LTS comes out?
+
+When a new Blender LTS version comes out the previous LTS will be moved down to a lower priority, Ultimately we only want to support 1 or 2 Long Term support versions of blender at the same time so the oldest LTS will no longer be supported. However this would depend on a lot of things. For example MMD Tools, if MMD tools stop working on a older LTS version we support then we may decide to drop that LTS version. There are several factors to consider so there may even be times where we only support 1 LTS and there maybe times where we support several. 
