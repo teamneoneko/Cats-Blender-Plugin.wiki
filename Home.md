@@ -8,5 +8,6 @@ Welcome to the Cats-Blender-Plugin-Unofficial- wiki!
 3. [How to Install?](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/wiki/How-to-Install%3F)
 4. [Features](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/wiki/Features)
 5. [Common Issues](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/wiki/Common-Issues!)
+6. [Known Bugs](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/wiki/Known-Issue)
 6. [Tutorials and Resources](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/wiki/Tutorials-and-Resources)
 
