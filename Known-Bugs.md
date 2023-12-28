@@ -1,4 +1,4 @@
-This is a list of known issues, some might be fixed, some might not be.
+This is a list of known bugs/issues, some might be fixed, some might not be.
 
 ## Material Combiner issues:
 
