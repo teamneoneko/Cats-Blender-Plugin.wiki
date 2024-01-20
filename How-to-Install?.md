@@ -5,6 +5,8 @@
  - Install the addon in blender like so:
    - In Blender 3.6+ go to Edit > Preferences > Add-ons. Also you don't need to save the user settings there.
 
+For the 4.0 version please download it [Here](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/tree/blender-40).
+
 ![](https://i.imgur.com/LsEDL6q.gif)
 
 If installed correctly you should see cat's in your 3D View on your side bar (This appears when pressing the N Key on your keyboard). See image below.
