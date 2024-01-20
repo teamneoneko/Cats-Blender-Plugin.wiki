@@ -1,4 +1,5 @@
 ## Installation
+#### NOTE TO WINDOWS STORE USERS, STOP USING THE WINDOWS STORE VERSION YOU WILL HAVE ISSUES, PLEASE EITHER USE THE STEAM VERSION OR THE ONE FROM THE OFFICIAL BLENDER WEBSITE.
 
 - Download the plugin: [Cats Blender Plugin](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/releases)
    - **Important: Do NOT extract the downloaded zip! You will need the zip file during installation!**
