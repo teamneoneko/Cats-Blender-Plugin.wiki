@@ -19,3 +19,7 @@ If you have done the above you can also try:
 * Ensure you are using the recommended version of blender which you can see on the main page or in the readme. 
 * Ensure cats is up to date!
 * If your still having issues please open an issue [here!](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/issues)
+
+#### I Using blender from the windows store and I am having issues installing your plugin!
+
+* This is a simple fix, DO NOT USE THE WINDOWS STORE VERSION! it's not supported and causes issues with alot of plugins, please either use the steam version or the version off the official blender website.
