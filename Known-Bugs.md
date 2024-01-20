@@ -1,4 +1,4 @@
-This is a list of known bugs/issues, some might be fixed, some might not be.
+This is a list of known bugs/issues for ONLY the 3.6 version of cats, some might be fixed, some might not be. 
 
 ## Material Combiner issues:
 
@@ -10,3 +10,5 @@ This is a list of known bugs/issues, some might be fixed, some might not be.
 ## Importing 
 
 - When importing an pmx file for the first time, sometimes you will get an error, you can ignore this error and try again and it should just work. (I looking into a fix).
+
+I currently adding known issues for 4.0 as this is not a LTS yet.
