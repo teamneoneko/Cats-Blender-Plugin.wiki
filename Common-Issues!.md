@@ -23,3 +23,14 @@ If you have done the above you can also try:
 #### I Using blender from the windows store and I am having issues installing your plugin!
 
 * This is a simple fix, DO NOT USE THE WINDOWS STORE VERSION! it's not supported and causes issues with alot of plugins, please either use the steam version or the version off the official blender website.
+
+#### The Update checker keeps saying there is a new version!
+
+* You are most likely using an old version of the plugin, please ensure you are using the latest release for blender 3.6 which you can find here or this branch for blender 4.0.
+    * For blender 3.6 you plugin should be reporting version 3.6.x (x being the minor version number like 3.6.2) and for blender 4.0 you plugin should be 
+      reporting version 4.0.x (again x being the minor version number like 4.0.1).
+    * If you plugin is reporting older versions like 0.50.0, this means you have an outdated plugin and the updater has not been updated to account for 
+      the new version numbers.
+* Lastly, sometimes if you are on a VPN the version checker will sometimes freak out, however it seems only certain vpn's providers cause this and it's not something I can fix.
+
+If you are using an older version of the plugin like 0.50.0 or 0.40.0 and etc which does not reflect the new version numbering, DO NOT REPORT THE UPDATER ISSUE. Update you plugin as your issue will be instantly closed unless it's an actually issue with the latest versions of the plugin.
