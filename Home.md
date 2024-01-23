@@ -9,5 +9,6 @@ Welcome to the Cats-Blender-Plugin-Unofficial- wiki!
 4. [Features](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/wiki/Features)
 5. [Common Issues](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/wiki/Common-Issues!)
 6. [Known Bugs](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/wiki/Known-Bugs)
-6. [Tutorials and Resources](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/wiki/Tutorials-and-Resources)
+7. [Tutorials and Resources](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/wiki/Tutorials-and-Resources)
+8. [Legacy Features](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/wiki/Legacy-Features)
 
