@@ -1,6 +1,14 @@
 # Common Issues
 ### Here you will find a list of common issues with The Unofficial version of Cats.
 
+#### I have an issue on Blender 4.0
+
+Don't use blender 4.0, I basically plastered it everywhere that 4.0 is broken and updates will be slow as I am waiting for MMD tools to update, feel free to report issues but there most likely won't be fix unto the next Blender LTS is out which will be 4.2. I MASSIVELY advise you use blender 3.6 for now.
+
+#### I using blender 2.8 to 3.5, the plugin no worky
+
+We don't support those versions, maybe read the requirements [here](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/wiki/Requirements).
+
 #### My Materials go black when using the fix function?
 
 This is because you haven't assigned an texture to the material, when you use the fix function cats will automatically assign a black texture to your materials if haven't assigned one. This is my workaround for a bug which was removing the material nodes. I am working on a full fix for the issue, but for now all you have to do is assign a new texture to the material. However please make sure you have done the following.
