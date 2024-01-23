@@ -1,6 +1,7 @@
-### This page details a list of legacy features that may be removed in a later release:
+#### Note this wiki page only applies to Cats version 3.6.3 and 4.6.2 and above, older cats version does not have any legacy section.
+### This page details a list of legacy features that may be removed in a later release, you may currently find them in the legacy features section in cats.:
 
-#### Fix Model
+#### Fix Model Button. 
 * Fixes your model automatically by:
 * Reparenting bones
 * Removing unnecessary bones
