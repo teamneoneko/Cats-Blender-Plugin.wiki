@@ -5,7 +5,7 @@ This is the current policy regarding the un-official cats support for blender.
 |Version|Policy
 |--|--|
 | 3.6 LTS | We currently Fully Support Blender 3.6 LTS and it will be given priority unto the next LTS version come out. All 3.6 versions number will be under 3.6.x. Only 3.6 version are released as releases. |
-| 4.0 | The Main Branch has basic support for blender 4.0, the current Dev branch contains alot more fixes and updates. However this version will not be given priority unto MMD Tools has been fully updated and the next LTS comes out. All 4.0 versions numbers will be under 4.0.x. If you need a blender 4.0 version please see the 4.0 branch. |
+| 4.0 | The Main Branch has basic support for blender 4.0, the current Dev branch contains alot more fixes and updates. However this version will not be given priority unto MMD Tools has been fully updated and the next LTS comes out. MMD Tools does not plan to fully support blender 4.x unto the next LTS comes out which will be later this year. All Blender 4.0 versions number will be under 3.6.x. |
 
 
 #### Older Versions of Blender (Do not report issues on these versions).
@@ -18,4 +18,4 @@ This is the current policy regarding the un-official cats support for blender.
 
 #### What happens when a new LTS comes out?
 
-When a new Blender LTS version comes out the previous LTS will be moved down to a lower priority, Ultimately we only want to support 1 or 2 Long Term support versions of blender at the same time so the oldest LTS will no longer be supported. However this would depend on a lot of things. For example MMD Tools, if MMD tools stop working on a older LTS version we support then we may decide to drop that LTS version. There are several factors to consider so there may even be times where we only support 1 LTS and there maybe times where we support several. 
+When a new LTS comes out, we will make that LTS our main version, all older LTS's will be given a finale date of when we will support it too. For example if Blender 4.2 LTS comes out in June, we will give the 3.6 LTS about 6 month more support and updates so 3.6 would be supported unto November. Please note dates and how long we support a LTS is not finale.
