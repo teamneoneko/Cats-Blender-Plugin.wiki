@@ -1,0 +1,24 @@
+### This page details a list of legacy features that may be removed in a later release:
+
+#### Fix Model
+* Fixes your model automatically by:
+* Reparenting bones
+* Removing unnecessary bones
+* Renaming and translating objects and bones
+* Mixing weight paints
+* Rotating the hips
+* Joining meshes
+* Removing rigidbodies, joints and bone groups
+* Removing bone constraints
+* Deleting unused vertex groups
+* Using the correct shading
+* Making it compatible with Full Body Tracking
+* Combining similar materials
+
+Fix model has been confusing people for a long time, the only time you should be using this feature these days is if you are importing a older mmd model. Fix model should no longer be used and you SHOULD NOT use it for VRChat models as it may break certain aspects of your model. Please use the custom options instead.
+
+#### VRChat Full body fix:
+This full body fix SHOULD NOT be used anymore as it's not been needed for a couple years now.
+
+### When will you removed the above features?
+I don't know, most likely whenever I deem them not needed anymore. Some features may stay in the legacy features section longer then others, but all of them will be removed eventually. 
