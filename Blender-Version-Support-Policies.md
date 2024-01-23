@@ -5,8 +5,10 @@ This is the current policy regarding the un-official cats support for blender.
 |Version|Policy
 |--|--|
 | 3.6 LTS | We currently Fully Support Blender 3.6 LTS and it will be given priority unto the next LTS version come out. All 3.6 versions number will be under 3.6.x. Only 3.6 version are released as releases. |
-| 4.0 | The Main Branch has basic support for blender 4.0, the current Dev branch contains alot more fixes and updates. However this version will not be given priority unto MMD Tools has been fully updated and the next LTS comes out. MMD Tools does not plan to fully support blender 4.x unto the next LTS comes out which will be later this year. All Blender 4.0 versions number will be under 3.6.x. |
+| 4.0 | The Main Branch has basic support for blender 4.0, the current Dev branch contains alot more fixes and updates. However this version will not be given priority unto MMD Tools has been fully updated and the next LTS comes out. MMD Tools does not plan to fully support blender 4.x unto the next LTS comes out which will be later this year. All Blender 4.0 versions number will be under 4.0.x. |
 
+#### Further notes about blender 4.0:
+Blender 4.0 IS NOT my priority and I will not fix things for 4.0 as a priority and fixes could take several weeks. Also I will not backport fixes or changes from 3.6 when I release a 3.6 update, most fixes/ changes will be done via a big bulk update.
 
 #### Older Versions of Blender (Do not report issues on these versions).
 
