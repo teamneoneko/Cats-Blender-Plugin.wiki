@@ -1,5 +1,5 @@
 ### This page mainly contains the most common questions for decimation.
-### Please note decimation would soon become a legacy components for cats, we recommend to use [Tuxedo](https://github.com/feilen/tuxedo-blender-plugin).
+### Please note decimation will soon become a legacy components for cats, we recommend to use [Tuxedo](https://github.com/feilen/tuxedo-blender-plugin).
 
 #### Q: When ever I try to decimate a avatar it combines all the meshes?
 
