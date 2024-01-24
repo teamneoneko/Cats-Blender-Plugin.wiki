@@ -1,3 +1,7 @@
+### Wiki Pages
+
+[Decimation Wiki Page](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/wiki/Decimation)
+
 ### Tutorials
 
 1. [How to make twist bones for VRChat](https://www.youtube.com/watch?v=eOwd5KNypfA)
