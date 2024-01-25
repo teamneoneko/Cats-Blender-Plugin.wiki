@@ -217,7 +217,7 @@
    ##### Apply as Rest Pose
    - Applies the current pose position as the new rest position. This saves the shape keys and repairs ones that were broken due to scaling
    </details>
- - <details><summary>Applying shapekey to basis (ex: open mouth -> close mouth)</summary>
+ <details><summary>Applying shapekey to basis (ex: open mouth -> close mouth)</summary>
 
    ## Shape Key
 
@@ -228,7 +228,7 @@
    </details>
    <details><summary>Repair and Optimise Shapekeys</summary>
 
-  - ## Repair Shape Keys Optimise Shapekeys
+  ## Repair Shape Keys Optimise Shapekeys
 
    ![](https://i.imgur.com/xKaCY3u.png)
 
