@@ -173,7 +173,7 @@
    - Starts the merge process
 
    </details>
- - <details><summary>Auto updater and daily build of fixes from the dev</summary>
+ - <details><summary>Auto updater and the ability to use the development version.</summary>
 
    ## Settings and Updates
 
