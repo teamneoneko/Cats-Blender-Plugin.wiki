@@ -8,9 +8,13 @@
    - In Blender 3.6+ go to Edit > Preferences > Add-ons. Also you don't need to save the user settings there.
 
 #### Notes for Blender 4.0 users:
-Though we have updated cats to blender 4.0, please note there are still some issues with MMD Tools. Blender 4.0 is not out priority and will be behind the blender 3.6 version. We HIGHLY recommend blender 3.6 for the time being unless you REALLY need the new features in 4.0, which if your just making VRChat models or doing MMD stuff you most likely don't.
+Though we have updated cats to blender 4.0, please note there are still some issues with MMD Tools which may break some plugin functionality, this is not a cats issue so please redirect those issues to MMD Tools. Blender 4.0 is not our priority and will be behind the blender 3.6 version. We HIGHLY recommend using blender 3.6 for the time being unless you REALLY need the new features in 4.0, which if your just making VRChat models or doing MMD stuff you most likely don't.
 
-Belnder 4.0 also buggy and does have issues as well, we won't be recommending use of blender 4.x unto the first LTS comes out later this year.
+Blender 4.0 is also buggy and does have issues as well, we won't be recommending use of blender 4.x unto the first LTS comes out later this year.
+
+However if you must use blender 4.0 you can download it from this branch [here](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/tree/blender-40).
+
+You can find the development version for Blender 4.0 [here](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/tree/blender-40-dev).
 
 ![](https://i.imgur.com/LsEDL6q.gif)
 
