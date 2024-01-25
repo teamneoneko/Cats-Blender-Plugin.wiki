@@ -217,7 +217,7 @@
    ##### Apply as Rest Pose
    - Applies the current pose position as the new rest position. This saves the shape keys and repairs ones that were broken due to scaling
    </details>
- <details><summary>Applying shapekey to basis (ex: open mouth -> close mouth)</summary>
+ - <details><summary>Applying shapekey to basis (ex: open mouth -> close mouth)</summary>
 
    ## Shape Key
 
@@ -226,7 +226,7 @@
    **Apply Shape Key as Basis**
    - Applies the selected shape key as the new Basis and creates a reverted shape key from the selected one.
    </details>
-   <details><summary>Repair and Optimise Shapekeys</summary>
+   - <details><summary>Repair and Optimise Shapekeys</summary>
 
   ## Repair Shape Keys Optimise Shapekeys
 
@@ -238,7 +238,7 @@
    **Optimise Shape Keys**
    - Moves all shapeekey affected geometry into it's own mesh, decreasing gpu cost, you need to combine all meshes for this to be effective.
    </details>
-   <details><summary>Generate Twist Bones</summary>
+   - <details><summary>Generate Twist Bones</summary>
 
    - ## Generate Twist Bones
 
