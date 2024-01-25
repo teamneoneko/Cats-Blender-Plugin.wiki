@@ -11,7 +11,7 @@
  - <details><summary>Automatic decimation (Legacy) (while keeping shapekeys)</summary>
 
    ## Decimation
-   ####This feature will soon be a legacy feature in favour of users either using blender built in tools or Tuxedo.
+   #### This feature will soon be a legacy feature in favour of users either using blender built in tools or Tuxedo.
 
    ![](https://i.imgur.com/sMWKsv8.png)
 
