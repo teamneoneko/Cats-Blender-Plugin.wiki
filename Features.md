@@ -226,7 +226,7 @@
    **Apply Shape Key as Basis**
    - Applies the selected shape key as the new Basis and creates a reverted shape key from the selected one.
    </details>
-   - <details><summary>Repair and Optimise Shapekeys</summary>
+- <details><summary>Repair and Optimise Shapekeys</summary>
 
   ## Repair Shape Keys Optimise Shapekeys
 
@@ -247,7 +247,7 @@
    **Generate Twist Bones**
    - Attempts to generate an twist bone for a selected bone.
    </details>
- - <details><summary>Avatars 3.0 Eye Tracking Panel</summary>
+- <details><summary>Avatars 3.0 Eye Tracking Panel</summary>
 
    ## Avatars 3.0 Eye Tracking Panel
    ![](https://i.imgur.com/x5Hkmfi.png)
