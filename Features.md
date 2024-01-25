@@ -228,7 +228,7 @@
    </details>
    <details><summary>Repair and Optimise Shapekeys</summary>
 
-   ## Repair Shape Keys Optimise Shapekeys
+  - ## Repair Shape Keys Optimise Shapekeys
 
    ![](https://i.imgur.com/xKaCY3u.png)
 
@@ -240,7 +240,7 @@
    </details>
    <details><summary>Generate Twist Bones</summary>
 
-   ## Generate Twist Bones
+   - ## Generate Twist Bones
 
    ![](https://i.imgur.com/G7oZiMO.png)
 
