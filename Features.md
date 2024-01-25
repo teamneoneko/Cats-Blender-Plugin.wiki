@@ -238,7 +238,7 @@
    **Optimise Shape Keys**
    - Moves all shapeekey affected geometry into it's own mesh, decreasing gpu cost, you need to combine all meshes for this to be effective.
    </details>
-   - <details><summary>Generate Twist Bones</summary>
+- <details><summary>Generate Twist Bones</summary>
 
    - ## Generate Twist Bones
 
