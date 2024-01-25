@@ -1,6 +1,20 @@
 ### This page mainly contains the most common questions for decimation.
 ### Please note decimation will soon become a legacy components for cats, we recommend to use [Tuxedo](https://github.com/feilen/tuxedo-blender-plugin).
 
+Decimate your model automatically, this should only be used on models with no shape keys as it WILL remove them.
+
+#### Save Decimation:
+This will only decimate meshes with no shape keys.
+
+#### Half Decimation:
+This will only decimate meshes with less than 4 shape keys as those are often not used.
+
+#### Full Decimation:
+This will decimate your whole model deleting all shape keys in the process.
+
+#### Custom Decimation:
+This lets you choose the meshes and shape keys that should not be decimated.
+
 #### Q: When ever I try to decimate a avatar it combines all the meshes?
 
 A: This is Intended, please use blender version instead if you was to decimate individual objects.
