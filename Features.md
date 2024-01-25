@@ -8,11 +8,12 @@
    The script generates 15 shape keys from the 3 shape keys you specified. It uses the mouth visemes A, OH and CH to generate this output.
    </details>
 
- - <details><summary>Automatic decimation (while keeping shapekeys)</summary>
+ - <details><summary>Automatic decimation (Legacy) (while keeping shapekeys)</summary>
 
    ## Decimation
+   ####This feature will soon be a legacy feature in favour of users either using blender built in tools or Tuxedo.
 
-   ![](https://i.imgur.com/5u3teLp.png)
+   ![](https://i.imgur.com/sMWKsv8.png)
 
    **Decimate your model automatically.**
 
