@@ -4,11 +4,11 @@ This is the current policy regarding the un-official cats support for blender.
 ### Latest versions of Blender.
 |Version|Policy
 |--|--|
-| 3.6 LTS | We currently Fully Support Blender 3.6 LTS and it will be given priority unto the next LTS version come out. All 3.6 versions number will be under 3.6.x. Only 3.6 version are released as releases. |
-| 4.0 | The Main Branch has basic support for blender 4.0, the current Dev branch contains alot more fixes and updates. However this version will not be given priority unto MMD Tools has been fully updated and the next LTS comes out. MMD Tools does not plan to fully support blender 4.x unto the next LTS comes out which will be later this year. All Blender 4.0 versions number will be under 4.0.x. |
+| 3.6 LTS | We currently Fully Support Blender 3.6 LTS and it will be given priority unto the next LTS version come out. All 3.6 versions number will be under 3.6.x. Only 3.6 version are released on the release tab. |
+| 4.0 | The 4.0 branch has basic support for blender 4.0, the current 4.0 dev branch may contain further fixes and updates. However this version is not the priorty and won't be given any priorty unto the Blender 4.2 LTS releases later this year. Please note this version may have issues as MMD tools which cats uses has not fully been updated to blender 4.0 and won't be unto the 4.2 LTS. All blender 4.0 releases will be released under version number 4.0.x. |
 
 #### Further notes about blender 4.0:
-Blender 4.0 IS NOT my priority and I will not fix things for 4.0 as a priority and fixes could take several weeks. Also I will not backport fixes or changes from 3.6 when I release a 3.6 update, most fixes/ changes will be done via a big bulk update.
+Blender 4.0 IS NOT my priority and I will not fix things for 4.0 as a priority this means fixes and update for 4.0 could take several weeks. Also I will not backport fixes or changes from 3.6 when I release an 3.6 update, most fixes/ changes will be done via a big bulk update later on for 4.0.
 
 #### Older Versions of Blender (Do not report issues on these versions).
 
@@ -16,7 +16,7 @@ Blender 4.0 IS NOT my priority and I will not fix things for 4.0 as a priority a
 |--|--|
 | 3.3, 3.4 and 3.5 | No longer supported, the last version to support these versions of blender is 0.40.0 https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/releases/tag/0.40.0 |
 | 3.2 and below | No longer supported, the last version to support these versions is 0.30.0 however this may have issues on 2.8, please use the official version of cats for 2.8. https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/releases/tag/0.30.0|
-|2.79|Even the official cats has not worked on this version of Blender properly for a long time, we do not support this version. |
+|2.79|Even the official cats has not worked on this version of Blender properly for a long time, we do not support this version, please use an older version of the official cats for this version of blender. |
 
 #### What happens when a new LTS comes out?
 
