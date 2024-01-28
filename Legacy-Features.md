@@ -1,4 +1,4 @@
-#### Note this wiki page only applies to Cats version 3.6.4 and 4.6.2 and above, older cats version does not have any legacy section.
+#### Note this wiki page only applies to Cats version 3.6.4.0 and 4.6.2.0 and above, older cats version does not have any legacy section.
 ### This page details a list of legacy features that may be removed in a later release, you may currently find them in the legacy features section in cats.:
 
 #### Fix Model Button. 
