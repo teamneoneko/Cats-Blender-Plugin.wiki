@@ -41,6 +41,6 @@ If you have done the above you can also try:
 
 If you are using an older version of the plugin like 0.50.0, 0.40.0 or new version letters before 3.6.4.1 and 4.2.2.1 (Like 3.6.4 and 4.2.2 without the last number) and etc which does not reflect the newer version numbering, DO NOT REPORT THE UPDATER ISSUE. Update you plugin as this will most likely resolve your issue, any issues created for the above will be instantly closed. 
 
-#### The Update checker keeps trying to update me to a version of the plugin which is for a different version of blender.
+#### The Update checker keeps trying to update me to a version of the plugin which is for a different version of blender, why?
 
 We have updated the updater to tell the difference between different version of blender for the plugin, you most likely have a old version of the plugin, please manually update the plugin for your version of blender. 
