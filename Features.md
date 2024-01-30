@@ -1,5 +1,125 @@
 ## Features (Click to Expand)
- - <details><summary>Creating lip syncing</summary>
+
+- <details><summary>Quick Access</summary>
+  The Quick Access Panel has a few options so you can quickly do some common things in blender.
+  
+   ![Screenshot 2024-01-30 151715](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/assets/104736380/df4cbb6c-2786-4f50-92c3-5b6b89475656)
+
+   ##### Import/Export Model
+   - Imports a model of the selected type with the optimal settings
+     - Supported types:
+       - MMD: .pmx/.pmd
+       - XNALara: .xps/.mesh/.ascii
+       - Source: .smd/.qc/.vta/.dmx
+       - VRM: .vrm
+       - FBX: .fbx
+       - DAE: .dae 
+       - ZIP: .zip"
+   - Exports a model as an .fbx with the optimal settings
+
+   #### Join all meshes
+   - Join all meshes together.
+
+   #### Combine Materials
+   - Combines Similar materials, this can reduce draw calls in Unity and VRChat. Your avatar should visibly look the same after using this.
+
+   ##### Start Pose Mode
+   - Lets you test how bones will move.
+
+   ##### Pose to Shape Key
+   - Saves your current pose as a new shape key.
+
+   ##### Apply as Rest Pose
+   - Applies the current pose position as the new rest position. This saves the shape keys and repairs ones that were broken due to scaling
+  </details>
+
+- <details><summary>Optimization</summary>
+   
+   ## Atlas Tab
+
+   ### Texture atlas
+
+   ![](https://i.imgur.com/Mav3P9e.png)
+
+   **Texture atlas is the process of combining multiple textures into one to drastically reduce draw calls and therefore make your model much more performant**
+
+   ##### Create Atlas
+   - Combines all selected materials into one texture. If no material list is generated it will combine all materials.
+
+   ##### Generate Material List
+   - Lists all materials of the current model and lets you select which ones you want to combine.
+
+   ##### Useful Tips:
+   - Split transparent and non-transparent textures into separate atlases to avoid transparency issues
+   - Make sure that the created textures are not too big, because Unity will downscale them to 2048x2048.
+     Split them across multiple atlases or reduce the individual texture sizes. This can be easily done in the MatCombiner tab.
+   - You can tell Unity to use up to 8k textures.
+     Do so by selecting the texture and then choose a different Max Size and/or Compression in the inspector:
+     ![](https://i.imgur.com/o01T4Gb.png)
+
+   ## Bones Tab
+   The bones tab has several things to help optimizations your bones and weights and etc.  
+
+   ## Bone merging
+
+   ![](https://i.imgur.com/PL8THn8.png)
+
+   **Lets you reduce overall bone count in a group set of bones.**
+   This works by checking all bones and trying to figure out if they can be grouped together, which will appear in a list for you to choose from. After satisfied with the selection of this group you can then set a percentage value how much bones you would like to merge together in itself and press 'Merge bones'
+
+   ##### Refresh list
+   - Clears the group bones list cache and rebuild it, useful if bones have changed or your model
+
+   ##### Merge bones
+   - Starts the merge process
+
+   #### Merge Weights
+   - Deletes the selected bones and adds their weight to their respective parents
+
+   #### Delete Zero Weight Bones
+   - Cleans up the bones hierarchy, deleting all bones that don't directly affect any vertices
+
+   #### Delete Constraints
+   - Removes constrains between bones causing specific bone movement as these are not used by VRChat
+
+   #### Materials and Meshes Tab
+
+   ![Screenshot 2024-01-30 152101](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/assets/104736380/a49d7ce8-9ddb-4be5-a440-8847aa1bfd4d)
+
+   #### Combine Materials
+   - Combines Similar materials, this can reduce draw calls in Unity and VRChat. Your avatar should visibly look the same after using this.
+
+   #### Convert Textures to PNG
+   - Converts all textures files into png files, the can help with transparency and compatibility issues.     
+   
+   #### Join all meshes
+   - Join all meshes together.
+
+   #### Join all meshes
+   - Joins currently selected meshes together.
+
+   ##### Remove Doubles
+   - Merges duplicated faces and vertices of the selected meshes.
+  </details>
+- <details><summary>MMD Options</summary>
+
+   ![Screenshot 2024-01-30 160850](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/assets/104736380/a2ae6276-9b70-4e90-af12-0eea6d1e67d1)
+   
+   ##### Fix Model
+   - Fixes your model automatically by:
+     - Reparenting bones
+     - Removing unnecessary bones
+     - Renaming and translating objects and bones
+     - Mixing weight paints
+     - Rotating the hips
+     - Removing bone constraints
+     - Deleting unused vertex groups
+
+     ##### Fix Materials
+   - Applies some vrchat related fixes, fixes shaders and etc.
+
+  </details>
+- <details><summary>Creating lip syncing</summary>
 
    ## Visemes (Lip Sync)
    ![](https://i.imgur.com/SWjhe9y.png)
@@ -8,7 +128,7 @@
    The script generates 15 shape keys from the 3 shape keys you specified. It uses the mouth visemes A, OH and CH to generate this output.
    </details>
 
- - <details><summary>Automatic decimation (Legacy) (while keeping shapekeys)</summary>
+- <details><summary>Automatic decimation (Legacy) (while keeping shapekeys)</summary>
 
    ## Decimation
    #### This feature will soon be a legacy feature in favour of users either using blender built in tools or Tuxedo.
@@ -30,48 +150,7 @@
    - This lets you choose the meshes and shape keys that should not be decimated.
 
    </details>
- - <details><summary>Creating root bones for Dynamic Bones</summary>
-
-   ## Bone parenting
-
-   ![](https://i.imgur.com/lH8lNVa.png)
-
-   **Useful for Dynamic Bones where it is ideal to have one root bone full of child bones.**
-   This works by checking all bones and trying to figure out if they can be grouped together, which will appear in a list for you to choose from. After satisfied with the selection of this group you can then press 'Parent bones' and the child bones will be parented to a new bone named RootBone_xyz
-
-   ##### To parent
-   - List of bones that look like they could be parented together to a root bone. Select a group of bones from the list and press "Parent bones"
-
-   ##### Refresh list
-   - Clears the group bones list cache and rebuild it, useful if bones have changed or your model
-
-   ##### Parent bones
-   - Starts the parent process
-
- - <details><summary>Optimizing materials by creating an atlas</summary>
-
-   ## Texture atlas
-
-   ![](https://i.imgur.com/Mav3P9e.png)
-
-   **Texture atlas is the process of combining multiple textures into one to drastically reduce draw calls and therefore make your model much more performant**
-
-   ##### Create Atlas
-   - Combines all selected materials into one texture. If no material list is generated it will combine all materials.
-
-   ##### Generate Material List
-   - Lists all materials of the current model and lets you select which ones you want to combine.
-
-   ##### Useful Tips:
-   - Split transparent and non-transparent textures into separate atlases to avoid transparency issues
-   - Make sure that the created textures are not too big, because Unity will downscale them to 2048x2048.
-     Split them across multiple atlases or reduce the individual texture sizes. This can be easily done in the MatCombiner tab.
-   - You can tell Unity to use up to 8k textures.
-     Do so by selecting the texture and then choose a different Max Size and/or Compression in the inspector:
-     ![](https://i.imgur.com/o01T4Gb.png)
-
-   </details>
- - <details><summary>Creating custom models easily</summary>
+- <details><summary>Creating custom models easily</summary>
 
    ## Custom Model Creation
 
@@ -118,12 +197,11 @@
      - Press the "Attach Mesh" button -> Done!
 
    </details>
-
- - <details><summary>Translating shape keys, bones, materials and meshes. Fixing and joining/separation of meshes.</summary>
+- <details><summary>Translating shape keys, bones, materials and meshes.</summary>
 
    ## Model Options
 
-   ![](https://i.imgur.com/y6e3oYS.png)
+   ![Screenshot 2024-01-30 153346](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/assets/104736380/fdc0fea1-b6a5-453b-ab03-30b29a66042b)
 
    ##### Translation
    - Translate certain entities from any japanese to english.
@@ -131,18 +209,6 @@
 
    ##### Separate by material / loose parts / shapes
    - Separates a mesh by materials or loose parts or by whether or not the mesh is effected by a shape key
-
-   ##### Join meshes
-   - Joins all/selected meshes together
-
-   ##### Merge Weights
-   - Deletes the selected bones and adds their weight to their respective parents
-
-   ##### Delete Zero Weight Bones
-   - Cleans up the bones hierarchy, deleting all bones that don't directly affect any vertices
-
-   ##### Delete Constraints
-   - Removes constrains between bones causing specific bone movement as these are not used by VRChat
 
    ##### Recalculate Normals
    - Makes normals point inside of the selected mesh
@@ -154,26 +220,25 @@
    ##### Apply Transformations
    - Applies the position, rotation and scale to the armature and its meshes.
 
-   ##### Remove Doubles
-   - Merges duplicated faces and vertices of the selected meshes.
    </details>
- - <details><summary> Merging bone groups to reduce overall bone count.</summary>
+ - <details><summary> Parenting Bones.</summary>
+   ### Bone parenting
 
-   ## Bone merging
+   ![](https://i.imgur.com/lH8lNVa.png)
 
-   ![](https://i.imgur.com/PL8THn8.png)
+   **Useful for Dynamic Bones where it is ideal to have one root bone full of child bones.**
+   This works by checking all bones and trying to figure out if they can be grouped together, which will appear in a list for you to choose from. After satisfied with the selection of this group you can then press 'Parent bones' and the child bones will be parented to a new bone named RootBone_xyz
 
-   **Lets you reduce overall bone count in a group set of bones.**
-   This works by checking all bones and trying to figure out if they can be grouped together, which will appear in a list for you to choose from. After satisfied with the selection of this group you can then set a percentage value how much bones you would like to merge together in itself and press 'Merge bones'
+   ##### To parent
+   - List of bones that look like they could be parented together to a root bone. Select a group of bones from the list and press "Parent bones"
 
    ##### Refresh list
    - Clears the group bones list cache and rebuild it, useful if bones have changed or your model
 
-   ##### Merge bones
-   - Starts the merge process
-
+   ##### Parent bones
+   - Starts the parent process
    </details>
- - <details><summary>Auto updater and the ability to use the development version.</summary>
+- <details><summary>Auto updater and the ability to use the development version.</summary>
 
    ## Settings and Updates
 
@@ -184,40 +249,7 @@
    This is also where you can install dev version, a most recent build of bug fixes and beta features.
    Dev version is updated automatically to your machine. Dev version changes very often in response to bugs and issues reported in the issues page on github or on the cats discord server.
    </details>
- - <details><summary>Import a variety of models, test your model movements, and fix common model sources like SFM/Source and MMD</summary>
-
-   ## Model
-   ![](https://i.imgur.com/rfDIy6e.png)
-
-   ##### Import/Export Model
-   - Imports a model of the selected type with the optimal settings
-   - Exports a model as an .fbx with the optimal settings
-
-   ##### Fix Model
-   - Fixes your model automatically by:
-     - Reparenting bones
-     - Removing unnecessary bones
-     - Renaming and translating objects and bones
-     - Mixing weight paints
-     - Rotating the hips
-     - Joining meshes
-     - Removing rigidbodies, joints and bone groups
-     - Removing bone constraints
-     - Deleting unused vertex groups
-     - Using the correct shading
-     - Making it compatible with Full Body Tracking
-     - Combining similar materials
-
-   ##### Start Pose Mode
-   - Lets you test how bones will move.
-
-   ##### Pose to Shape Key
-   - Saves your current pose as a new shape key.
-
-   ##### Apply as Rest Pose
-   - Applies the current pose position as the new rest position. This saves the shape keys and repairs ones that were broken due to scaling
-   </details>
- - <details><summary>Applying shapekey to basis (ex: open mouth -> close mouth)</summary>
+- <details><summary>Applying shapekey to basis (ex: open mouth -> close mouth)</summary>
 
    ## Shape Key
 
