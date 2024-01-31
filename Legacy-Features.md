@@ -1,6 +1,17 @@
 #### Note this wiki page only applies to Cats version 3.6.4.0 and 4.6.2.0 and above, older cats version does not have any legacy section.
 ### This page details a list of legacy features that may be removed in a later release, you may currently find them in the legacy features section in cats.:
 
+#### VRChat Full body fix:
+This full body fix SHOULD NOT be used anymore as it's not been needed for a couple years now.
+
+#### Decimation:
+Though it's not a legacy feature just yet, it will be soon, decimation is a very basic feature of cats and is old and honestly doesn't work that well, cats did have a bake feature built into which was much better, however this was moved to a new plugin called tuxedo, this plugin is alot better at doing this and therefor cats will start recommended this plugin in future releases.
+
+### When will you removed the above features?
+I don't know, most likely whenever I deem them not needed anymore. Some features may stay in the legacy features section longer then others, but all of them will be removed eventually. 
+
+Features completely removed:
+
 #### Fix Model Button. 
 * Fixes your model automatically by:
 * Reparenting bones
@@ -18,11 +29,4 @@
 
 Fix model has been confusing people for a long time, the only time you should be using this feature these days is if you are importing a older mmd model. Fix model should no longer be used and you SHOULD NOT use it for VRChat models as it may break certain aspects of your model. Please use the custom options instead.
 
-#### VRChat Full body fix:
-This full body fix SHOULD NOT be used anymore as it's not been needed for a couple years now.
-
-#### Decimation:
-Though it's not a legacy feature just yet, it will be soon, decimation is a very basic feature of cats and is old and honestly doesn't work that well, cats did have a bake feature built into which was much better, however this was moved to a new plugin called tuxedo, this plugin is alot better at doing this and therefor cats will start recommended this plugin in future releases.
-
-### When will you removed the above features?
-I don't know, most likely whenever I deem them not needed anymore. Some features may stay in the legacy features section longer then others, but all of them will be removed eventually. 
+This feature has been moved to the mmd options buttons, it is now called Fix MMD Model, it also only does certain things, other features of this button have been moved to manual buttons.
