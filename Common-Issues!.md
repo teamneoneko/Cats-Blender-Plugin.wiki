@@ -3,7 +3,7 @@
 
 #### I have an issue on Blender 4.0
 
-Don't use blender 4.0, I basically plastered it everywhere that 4.0 is broken and updates will be slow as I am waiting for MMD tools to update, feel free to report issues but there most likely won't be fix unto the next Blender LTS is out which will be 4.2. I MASSIVELY advise you use blender 3.6 for now.
+Though I have gone to my best effort to make cats work with 4.0, some things may not work so don't use blender 4.0. Iv'e basically plastered it everywhere that 4.0 has issues and updates will be slow as I am waiting for MMD tools to update. Feel free to report issues but there most likely won't be fix unto the next Blender LTS is out which will be 4.2. I MASSIVELY advise you use blender 3.6 for now.
 
 #### I using blender 2.8 to 3.5, the plugin no worky
 
@@ -34,13 +34,13 @@ If you have done the above you can also try:
 
 #### The Update checker keeps saying there is a new version!
 
-* You are most likely using an old version of the plugin, please ensure you are using the latest release for blender 3.6 which you can find here or this branch for blender 4.0.
-    * For blender 3.6 your plugin should be reporting version 3.6.x.x (the x.x is the cats version number like 3.6.4.1) and for blender 4.0 your plugin should be reporting version 4.0.x.x (the x.x is the cats version number like 4.2.2.1)).
-    * If you plugin is reporting older versions like 0.50.0 or 3.6.4 (Without the last number like 3.6.4.1), this means you have an outdated plugin and the updater has not been updated to account for the new version numbers on older versions of the plugin.
+* You are most likely using an old version of the plugin, please ensure you are using the latest release for your version of blender.
+    * For blender 3.6 your plugin should be reporting version 3.6.x.x (the x.x is the cats version number like 3.6.4.1) and for blender 4.0 your plugin should be reporting version 4.0.x.x (the x.x is the cats version number like 4.2.2.1).
+    * If your plugin is reporting older versions like 0.50.0 or 3.6.4 (Without the last number like 3.6.4.1), this means you have an outdated plugin and the updater has not been updated to account for the new version numbers on older versions of the plugin.
 * Lastly, sometimes if you are on a VPN the version checker will sometimes freak out, however it seems only certain vpn's providers cause this and it's not something I can fix.
 
-If you are using an older version of the plugin like 0.50.0, 0.40.0 or new version letters before 3.6.4.1 and 4.2.2.1 (Like 3.6.4 and 4.2.2 without the last number) and etc which does not reflect the newer version numbering, DO NOT REPORT THE UPDATER ISSUE. Update you plugin as this will most likely resolve your issue, any issues created for the above will be instantly closed. 
+If you are using an older version of the plugin like 0.50.0, 0.40.0 or new version letters before 3.6.4.1 and 4.2.2.1 (Like 3.6.4 and 4.2.2 without the last number) and etc which does not reflect the newer version numbering, DO NOT REPORT THE UPDATER ISSUE. Update you plugin as this will most likely resolve your issue, any issues created for the above will be instantly closed unless it's an fully legit issue with the updater.
 
 #### The Update checker keeps trying to update me to a version of the plugin which is for a different version of blender, why?
 
-We have updated the updater to tell the difference between different version of blender for the plugin, you most likely have a old version of the plugin, please manually update the plugin for your version of blender. 
+We have updated the updater to tell the difference between different version of blender for the plugin, you are most likely have a old version of the plugin, please manually update the plugin for your version of blender. 
