@@ -1,11 +1,5 @@
 This is a list of known bugs/issues for ONLY the 3.6 version of cats, some might be fixed, some might not be. 
 
-## Material Combiner issues:
-
-- First if you check the combine same materials button in the settings of the Fix Model button, it doesn't seem to do anything. (Might be fixed).
-- Second if you fix the model then try and use material combiner then it doesn't seem to combine the same materials. (Might be fixed).
-- Materials go black when hitting the fix button. (Attempted fix however broke material combiner, this issue may not be fixed but I am still looking into it).
-
 ### Material Combiner Plugin issues.
 There are some issues with Material Combiner plugin, these are the common fixes.
 
