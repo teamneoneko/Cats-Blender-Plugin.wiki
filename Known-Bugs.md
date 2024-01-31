@@ -18,12 +18,3 @@ There are some issues with Material Combiner plugin, these are the common fixes.
 - Make sure the VPN is not currently active.
 
 - **Windows** | Make sure Blender isn't installed from the Windows Store because it's not supported.
-
-
-## Importing 
-
-- When importing an pmx file for the first time, sometimes you will get an error, you can ignore this error and try again and it should just work. (I looking into a fix).
-
-I currently adding known issues for 4.0 as this is not a LTS yet.
-
-## Material Combiner Issues
