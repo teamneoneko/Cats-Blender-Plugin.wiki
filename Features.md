@@ -103,6 +103,8 @@
   </details>
 - <details><summary>MMD Options</summary>
 
+  ### MMD Options:
+
    ![Screenshot 2024-01-30 160850](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/assets/104736380/a2ae6276-9b70-4e90-af12-0eea6d1e67d1)
    
    ##### Fix Model
