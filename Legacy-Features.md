@@ -2,11 +2,13 @@
 ### This page details a list of legacy features that may be removed in a later release, you may currently find them in the legacy features section in cats.:
 
 #### VRChat Full body fix:
+Full body fix will be removed from Blender 4.1 (Cats version 4.1.1.0)
 This full body fix SHOULD NOT be used anymore as it's not been needed for a couple years now.
 
 #### Decimation:
-Decimation will be a legacy feature from Blender 4.1. 
-Decimation won't be removed from the blender 3.6 and 4.0 version of cats.
+Decimation will become a legacy feature from cats version 3.6.6.0 (Blender 3.6) and 4.0.4.0 (Blender 4.0) but won't be removed form these blender versions.
+Decimation will be removed feature from Blender 4.1 and onwards (Cats version 4.1.1.0)
+
 
 decimation is a very basic feature of cats and is old and honestly doesn't work that well, cats did have a bake feature built into which was much better, however this was moved to a new plugin called tuxedo, this plugin is alot better at doing this and therefor cats will start recommended this plugin in future releases.
 
