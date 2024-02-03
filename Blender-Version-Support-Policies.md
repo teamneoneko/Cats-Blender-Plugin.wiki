@@ -8,8 +8,8 @@ This is the current policy regarding the un-official cats support for blender.
 | 4.0 | The 4.0 branch has basic support for blender 4.0, the current 4.0 dev branch may contain further fixes and updates. However this version is not the priority and won't be given any priority unto the Blender 4.2 LTS releases later this year. Please note this version may have issues as MMD tools which cats uses has not fully been updated to blender 4.0 and won't be unto the 4.2 LTS. All blender 4.0 releases will be released under version number 4.0.x.x. | 20/05/2024 
 | 4.1 | The 4.1 branch has basic support for blender 4.1, the current 4.1 dev branch may contain further fixes and updates. However this version is not the priority and won't be given any priority unto the Blender 4.2 LTS releases later this year. Please note this version may have issues as MMD tools which cats uses has not fully been updated to blender 4.0 and won't be unto the 4.2 LTS. | PLEASE NOTE BLENDER 4.1 IS CURRENTLY IN ALPHA AND SHOULD NOT BE USED FOR PRODUCTION USE |
 
-#### Further notes about blender 4.0:
-Blender 4.0 IS NOT my priority and I will not fix things for 4.0 as a priority this means fixes and update for 4.0 could take several weeks. Also I will not backport fixes or changes from 3.6 when I release an 3.6 update, most fixes/ changes will be done via a big bulk update later on for 4.0.
+#### Further notes about blender 4.0 and 4.1:
+Blender 4.0 and 4.1 IS NOT my priority and I will not fix things for 4.0 and 4.1 as a priority this means fixes and update for 4.0 and 4.1 could take several weeks. Also I will not backport fixes or changes from 3.6 when I release an 3.6 update, most fixes/ changes will be done via a big bulk update later on for 4.0 and 4.1.
 
 #### Older Versions of Blender (Do not report issues on these versions).
 
