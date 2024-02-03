@@ -5,7 +5,10 @@
 This full body fix SHOULD NOT be used anymore as it's not been needed for a couple years now.
 
 #### Decimation:
-Though it's not a legacy feature just yet, it will be soon, decimation is a very basic feature of cats and is old and honestly doesn't work that well, cats did have a bake feature built into which was much better, however this was moved to a new plugin called tuxedo, this plugin is alot better at doing this and therefor cats will start recommended this plugin in future releases.
+Decimation will be a legacy feature from Blender 4.1. 
+Decimation won't be removed from the blender 3.6 and 4.0 version of cats.
+
+decimation is a very basic feature of cats and is old and honestly doesn't work that well, cats did have a bake feature built into which was much better, however this was moved to a new plugin called tuxedo, this plugin is alot better at doing this and therefor cats will start recommended this plugin in future releases.
 
 ### When will you removed the above features?
 I don't know, most likely whenever I deem them not needed anymore. Some features may stay in the legacy features section longer then others, but all of them will be removed eventually. 
