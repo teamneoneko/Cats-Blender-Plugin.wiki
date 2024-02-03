@@ -2,10 +2,10 @@
 
 This is the current policy regarding the un-official cats support for blender.
 ### Latest versions of Blender.
-|Version|Policy|End Of Life Date
+|Version: |Policy: |End Of Life Date/ Notes:
 |--|--|--|
 | 3.6 LTS | We currently Fully Support Blender 3.6 LTS and it will be given priority unto the next LTS version come out. All 3.6 versions number will be under 3.6.x.x. Only 3.6 version are released on the release tab. |
-| 4.0 | The 4.0 branch has basic support for blender 4.0, the current 4.0 dev branch may contain further fixes and updates. However this version is not the priority and won't be given any priority unto the Blender 4.2 LTS releases later this year. Please note this version may have issues as MMD tools which cats uses has not fully been updated to blender 4.0 and won't be unto the 4.2 LTS. All blender 4.0 releases will be released under version number 4.0.x.x. | 20/05/2024 THIS MEAN AFTER THE 20/05/2024 WE WILL NO LONGER SUPPORT BLENDER 4.0 
+| 4.0 | The 4.0 branch has basic support for blender 4.0, the current 4.0 dev branch may contain further fixes and updates. However this version is not the priority and won't be given any priority unto the Blender 4.2 LTS releases later this year. Please note this version may have issues as MMD tools which cats uses has not fully been updated to blender 4.0 and won't be unto the 4.2 LTS. All blender 4.0 releases will be released under version number 4.0.x.x. | 20/05/2024 
 | 4.1 | The 4.1 branch has basic support for blender 4.1, the current 4.1 dev branch may contain further fixes and updates. However this version is not the priority and won't be given any priority unto the Blender 4.2 LTS releases later this year. Please note this version may have issues as MMD tools which cats uses has not fully been updated to blender 4.0 and won't be unto the 4.2 LTS. | PLEASE NOTE BLENDER 4.1 IS CURRENTLY IN ALPHA AND SHOULD NOT BE USED FOR PRODUCTION USE |
 
 #### Further notes about blender 4.0:
@@ -22,3 +22,7 @@ Blender 4.0 IS NOT my priority and I will not fix things for 4.0 as a priority t
 #### What happens when a new LTS comes out?
 
 When a new LTS comes out, we will make that LTS our main version, all older LTS's will be given a finale date of when we will support it too. For example if Blender 4.2 LTS comes out in June, we will give the 3.6 LTS about 6 month more support and updates so 3.6 would be supported unto November. Please note dates and how long we support a LTS is not finale.
+
+#### What does end of Life mean?
+
+This is the date where we stop supporting a blender version, we have to do this because it's alot of work to support all blender version due to massive API changes lately and more. Therefor when I new blender version comes out we will announce an end of life date to a previous version. This means that version of blender will not receive any new version of cats and newer version of cats will not work on that blender version.
