@@ -1,4 +1,4 @@
-This is a list of known bugs/issues for ONLY the 3.6 version of cats, some might be fixed, some might not be. 
+#### This is a list of known bugs/issues for cats!
 
 There is no current known bugs for Cats, if you have found one [click here](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/issues) to report it.
 
