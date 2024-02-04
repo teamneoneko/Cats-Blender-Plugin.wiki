@@ -9,9 +9,9 @@ Though I have gone to my best effort to make cats work with 4.0, some things may
 
 We don't support those versions, maybe read the requirements [here](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/wiki/Requirements).
 
-#### My Materials go black when using the fix function?
+#### My Materials go black/ white when using the fix materials function?
 
-This is because you haven't assigned an texture to the material, when you use the fix function cats will automatically assign a black texture to your materials if haven't assigned one. This is my workaround for a bug which was removing the material nodes. I am working on a full fix for the issue, but for now all you have to do is assign a new texture to the material. However please make sure you have done the following.
+This is because you haven't assigned an texture to the material, when you use the fix materials function cats will automatically assign a white color to your materials if haven't assigned one. if your having other issues other then this then please do the following:
 
 * Make sure you are using the recommended version of Blender.
 * Make sure you cat's is up to date.
@@ -20,7 +20,6 @@ If you have done the above you can also try:
 
 *  Ensure you have textures assigned to all you materials, even if it's just a simple white texture.
 *  You can downgrade to version 2.15.26 of the VRM Addon https://github.com/saturday06/VRM-Addon-for-Blender/releases/download/2_15_26/VRM_Addon_for_Blender-2_15_26.zip
-* Lastly you can try to set material combiner's override to the Lit Color Texture for every material.
 
 #### My blender has crashed, why why why?
 
