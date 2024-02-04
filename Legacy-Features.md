@@ -13,7 +13,9 @@ Decimation will be removed feature from Blender 4.1 and onwards (Cats version 4.
 decimation is a very basic feature of cats and is old and honestly doesn't work that well, cats did have a bake feature built into which was much better, however this was moved to a new plugin called tuxedo, this plugin is alot better at doing this and therefor cats will start recommended this plugin in future releases.
 
 ### When will you removed the above features?
-Decimation will be removed feature from Blender 4.1 and onwards (Cats version 4.1.1.0)
+Decimation and the full body fix will be removed features from Blender 4.1 and onwards (Cats version 4.1.1.0)
+Please use Tuxedo for a much better decimation and bake features, there will be no cats replacement for this.
+There will be no full body fix for cats, this is because it's no longer needed for VRChat.
 
 ## Features completely removed:
 These features have been completely removed form cats and/or replaced with an new feature.
