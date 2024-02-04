@@ -13,9 +13,10 @@ Decimation will be removed feature from Blender 4.1 and onwards (Cats version 4.
 decimation is a very basic feature of cats and is old and honestly doesn't work that well, cats did have a bake feature built into which was much better, however this was moved to a new plugin called tuxedo, this plugin is alot better at doing this and therefor cats will start recommended this plugin in future releases.
 
 ### When will you removed the above features?
-I don't know, most likely whenever I deem them not needed anymore. Some features may stay in the legacy features section longer then others, but all of them will be removed eventually. 
+Decimation will be removed feature from Blender 4.1 and onwards (Cats version 4.1.1.0)
 
-Features completely removed:
+## Features completely removed:
+These features have been completely removed form cats and/or replaced with an new feature.
 
 #### Fix Model Button. 
 * Fixes your model automatically by:
