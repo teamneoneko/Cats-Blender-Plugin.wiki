@@ -37,4 +37,4 @@ These features have been completely removed form cats and/or replaced with an ne
 
 Fix model has been confusing people for a long time, the only time you should be using this feature these days is if you are importing a older mmd model. Fix model should no longer be used and you SHOULD NOT use it for VRChat models as it may break certain aspects of your model. Please use the custom options instead.
 
-This feature has been moved to the mmd options buttons, it is now called Fix MMD Model, it also only does certain things, other features of this button have been moved to manual buttons.
+This feature has been moved to the mmd options buttons, it is now called Fix MMD Model, it also only does certain things, other features of this button have been moved to manual buttons either in MDD options or in the Optimization sub menu.
