@@ -17,3 +17,5 @@ There are some issues with Material Combiner plugin, these are the common fixes.
 - Make sure the VPN is not currently active.
 
 - **Windows** | Make sure Blender isn't installed from the Windows Store because it's not supported.
+
+If you have any further issues with material combiner please start an issue [here](https://github.com/Grim-es/material-combiner-addon/issues), Material combiner has nothing to do with the cats plugin we only embed the UI into ours.
