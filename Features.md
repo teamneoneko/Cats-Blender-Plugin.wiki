@@ -105,7 +105,7 @@
 
   ### MMD Options:
    
-![Screenshot 2024-02-09 145818](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/assets/104736380/0d74e775-8f19-4481-8407-cd1fd098b243)
+   ![Screenshot 2024-02-09 145818](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/assets/104736380/0d74e775-8f19-4481-8407-cd1fd098b243)
    
    ##### Fix Model
    - Fixes your model automatically by:
