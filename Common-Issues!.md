@@ -1,7 +1,13 @@
 # Common Issues
 ### Here you will find a list of common issues with The Unofficial version of Cats.
 
-#### I have an issue on Blender 4.0
+#### Why is X feature not on my version of blender.
+
+
+#### I have an issue on Blender 4.0/ 4.1.
+If a feature listed [here](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/wiki/Features) is not on your version of blender this is because you are using either an older version of blender or a non LTS version.  the features list is for the latest LTS blender version that cats support, which is currently blender 3.6.x, some features may not be on older versions of blender or even newer versions of blender as our priority is the latest LTS version. Not a non LTS version of blender like blender 4.0/4.1.
+
+If you have a feature/ option which is in your version of cats but not in newer versions of cats that means we dropped support for that feature at somepoint. You can find all legacy features [here](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/wiki/Legacy-Features)
 
 Though I have gone to my best effort to make cats work with 4.0, some things may not work so don't use blender 4.0. Iv'e basically plastered it everywhere that 4.0 has issues and updates will be slow as I am waiting for MMD tools to update. Feel free to report issues but there most likely won't be fix unto the next Blender LTS is out which will be 4.2. I MASSIVELY advise you use blender 3.6 for now.
 
