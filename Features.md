@@ -104,8 +104,8 @@
 - <details><summary>MMD Options</summary>
 
   ### MMD Options:
-
-   ![Screenshot 2024-01-30 160850](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/assets/104736380/a2ae6276-9b70-4e90-af12-0eea6d1e67d1)
+   
+![Screenshot 2024-02-09 145818](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/assets/104736380/0d74e775-8f19-4481-8407-cd1fd098b243)
    
    ##### Fix Model
    - Fixes your model automatically by:
@@ -119,6 +119,9 @@
 
      ##### Fix Materials
    - Applies some vrchat related fixes, fixes shaders and etc.
+
+     ####Combine Materials
+   - Combines Similar materials, this can reduce draw calls in Unity and VRChat. Your avatar should visibly look the same after using this.
 
   </details>
 - <details><summary>Creating lip syncing</summary>
