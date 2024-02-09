@@ -58,7 +58,9 @@
      ![](https://i.imgur.com/o01T4Gb.png)
 
    ## Bones Tab
-   The bones tab has several things to help optimizations your bones and weights and etc.  
+   The bones tab has several things to help optimizations your bones and weights and etc. 
+
+   ![Screenshot 2024-02-09 151058](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/assets/104736380/021a9a5e-22eb-44b2-8780-924720113571) 
 
    ## Bone merging
 
@@ -68,19 +70,26 @@
    This works by checking all bones and trying to figure out if they can be grouped together, which will appear in a list for you to choose from. After satisfied with the selection of this group you can then set a percentage value how much bones you would like to merge together in itself and press 'Merge bones'
 
    ##### Refresh list
-   - Clears the group bones list cache and rebuild it, useful if bones have changed or your model
+   - Clears the group bones list cache and rebuild it, useful if bones have changed or your model.
 
    ##### Merge bones
-   - Starts the merge process
+   - Starts the merge process.
 
    #### Merge Weights
-   - Deletes the selected bones and adds their weight to their respective parents
+   - Deletes the selected bones and adds their weight to their respective parents.
 
    #### Delete Zero Weight Bones
-   - Cleans up the bones hierarchy, deleting all bones that don't directly affect any vertices
+   - Cleans up the bones hierarchy, deleting all bones that don't directly affect any vertices.
+     - Keep bones with _twist check box keeps any bones with _twist or Twist in their name, it is off by default.
 
    #### Delete Constraints
-   - Removes constrains between bones causing specific bone movement as these are not used by VRChat
+   - Removes constrains between bones causing specific bone movement as these are not used by VRChat.
+
+   #### Duplicate Bones
+   - Duplicate selected bones and their weights and renames them to _L or _R.
+
+   #### Connect Bones
+   - Connects all bones to their respected children.
 
    #### Materials and Meshes Tab
 
