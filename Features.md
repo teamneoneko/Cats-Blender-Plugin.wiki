@@ -1,4 +1,4 @@
-#### Please note the features list is for the latest LTS blender version that cats support, which is currently blender 3.6.x, some features may not be on older versions of blender or even newer versions of blender as our priority is the latest LTS not non LTS version of blender like blender 4.0/4.1.
+#### Please note the features list is for the latest LTS blender version that cats support, which is currently blender 3.6.x, some features may not be on older versions of blender or even newer versions of blender as our priority is the latest LTS version. Not a non LTS version of blender like blender 4.0/4.1.
 
 ## Features (Click to Expand)
 
