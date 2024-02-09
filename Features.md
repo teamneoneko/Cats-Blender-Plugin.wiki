@@ -120,7 +120,7 @@
      ##### Fix Materials
    - Applies some vrchat related fixes, fixes shaders and etc.
 
-     ####Combine Materials
+     #### Combine Materials
    - Combines Similar materials, this can reduce draw calls in Unity and VRChat. Your avatar should visibly look the same after using this.
 
   </details>
