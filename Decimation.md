@@ -34,7 +34,7 @@ A: You most likely decimated too far, try again, or try the blender tools instea
 A: Yes, yes you should, cats system isn't the greatest, for simple things it's fine, however for anything else your better learning how to use blenders tools. You can also try Tuxedo which is a other plugin for blender. This contains the smart decimation and bake features that was once in cats. [Click Here](https://github.com/feilen/tuxedo-blender-plugin) to find out more.
 
 #### Q: My shape keys are gone WAAAAAAAA
-First of all facepalm, did you even read any of the tool tips or even the top of the page, this feature should only be used on models with no shapekeys as it will remove them otherwise. read the page fully for more info, if you used custom decimation and the shapekeys are still being removed, well bad news for you, you most likely added too many. Cats system isn't great hence why I said just use blender version of Tuxedo, there a reason why I getting rid of it.
+First of all facepalm, did you even read any of the tool tips or even the top of the page, this feature should only be used on models with no shapekeys as it will remove them otherwise. read the page fully for more info. If you used custom decimation and the shapekeys are still being removed, well bad news for you, you most likely added too many. Cats system isn't great hence why I said just use blender's in-built tools or use the Tuxedo plugin, there a reason why I getting rid of it.
 
 
 
