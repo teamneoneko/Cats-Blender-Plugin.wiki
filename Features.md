@@ -149,6 +149,7 @@
 
    ## Decimation
    #### This feature will soon be a legacy feature in favour of users either using blender built in tools or Tuxedo.
+   ##### You can read more about this feature [here](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/wiki/Decimation)
 
    ![](https://i.imgur.com/sMWKsv8.png)
 
