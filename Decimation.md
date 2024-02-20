@@ -17,7 +17,7 @@ This lets you choose the meshes and shape keys that should not be decimated.
 
 #### Q: When ever I try to decimate a avatar it combines all the meshes?
 
-A: This is Intended, please use blender version instead if you was to decimate individual objects.
+A: This is Intended, please use the blender version instead if you was to decimate individual objects.
 Click on the object you want, go into edit mode and press X a new menu should pop up, you can try to dissolve edges, vertex and etc or try the limited dissolve function. there are other ways to do this in blender as well. you can also decimate from in Edit mode with Mesh submenu then Clean Up then Decimate Geometry
 
 #### Q: My Visemes/ shape keys no longer work or have issues.
