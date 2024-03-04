@@ -297,12 +297,51 @@
    **Generate Twist Bones**
    - Attempts to generate an twist bone for a selected bone.
    </details>
-- <details><summary>Avatars 3.0 Eye Tracking Panel</summary>
+- <details><summary>Eye Tracking Panels</summary>
 
-   ## Avatars 3.0 Eye Tracking Panel
-   ![](https://i.imgur.com/x5Hkmfi.png)
+   ## Avatars Eye Tracking Panel
+   
+   ![Screenshot 2024-03-04 200811](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/assets/104736380/23d4bdcb-9266-4320-805b-3803f9af819b)
+
+
+   ## Eye Tracking for VRChat SDK3:
+
+   ![Screenshot 2024-03-04 200831](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/assets/104736380/fec7cc47-a4ff-44cf-91ad-94a51937f73f)
 
    **Rotate eye bones so they point straight up and have zero roll, simplifying the eye-tracking setup in Unity for VRChat.**
+
    This feature was a pull request by Mysteryem on the original Cats project so i ported it over.
    Original request https://github.com/absolute-quantum/cats-blender-plugin/pull/599
+
+   ## Legacy Eye Tracking (For games like ChilloutVR or other games that need it):
+
+   ![Screenshot 2024-03-04 200827](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/assets/104736380/32c6b7d7-3df1-429a-a315-8fe858ad09f0)
+
+
+   Eye tracking is used to artificially track someone when they come close to you. It's a good idea to check the eye movement in the testing tab after 
+   this operation to check the validity of the automatic eye tracking creation.
+
+   ### Disable Eye Blinking
+   Disables eye blinking. Useful if you only want eye movement.
+  
+   ### Disable Eye Movement
+   Disables eye movement. Useful if you only want blinking. IMPORTANT: Do your decimation first if you check this!
+  
+   ### Eye Movement Speed
+   Configure eye movement speed
+
+   </details>
+- <details><summary>Export Shapekey Translation to CSV</summary>
+   
+   ### Export Shapekey Translation to CSV
+   
+   To allow easier translations for aminations and etc in Unity you can now export your shapekey translations to an CSV file. the way the file is formatted is mesh/object,original,translated so mesh first, the original translation then the translated one.
+
+   ![Screenshot 2024-03-04 201704](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/assets/104736380/ad61a042-7bbb-42e8-b9b8-e3b25460dc63)
+
+   #### Export Shape Keys Translations CSV 
+   As default this is unchecked, however when checked it will export a CSV file whenever the user translates shapekeys to an CSV file located in your documents - Cats. 
+
+  #### Custom CSV Export Location
+  This allows the user to select an custom CSV export location.
    </details>
