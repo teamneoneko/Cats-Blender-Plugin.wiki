@@ -1,6 +1,7 @@
 #### This is a list of known bugs/issues for cats!
 
 There is no current known bugs for Cats, if you have found one [click here](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/issues) to report it.
+
 DO NOT REPORT BUGS ON MY DISCORD AND DO NOT REPORT BUGS OR ISSUES ON THE OFFICIAL CATS DISCORD AS WELL.
 
 
