@@ -135,6 +135,9 @@
      #### Combine Materials
    - Combines Similar materials, this can reduce draw calls in Unity and VRChat. Your avatar should visibly look the same after using this.
 
+     #### Remove Rigid Bodies and Joints.
+   - This will remove all Rigid Bodies and Joints from your model, this should be use if you planning of putting your MMD model into VRChat as these are not used by VRChat.
+
   </details>
 - <details><summary>Creating lip syncing</summary>
 
