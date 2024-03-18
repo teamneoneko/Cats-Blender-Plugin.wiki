@@ -34,7 +34,7 @@ If you have done the above you can also try:
 
 #### I Using blender from the windows store and I am having issues installing your plugin!
 
-* This is a simple fix, DO NOT USE THE WINDOWS STORE VERSION! it's not supported and causes issues with alot of plugins, please either use the steam version or the version off the official blender website.
+* This is a simple fix, DO NOT USE THE WINDOWS STORE VERSION! it's not supported and causes issues with alot of plugins, please either use the steam version or the version off the official blender website as no support will be given to windows store users.
 
 #### The Update checker keeps saying there is a new version!
 
