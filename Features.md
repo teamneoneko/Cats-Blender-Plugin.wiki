@@ -335,13 +335,21 @@
    
    ### Export Shapekey Translation to CSV
    
-   To allow easier translations for aminations and etc in Unity you can now export your shapekey translations to an CSV file. the way the file is formatted is mesh/object,original,translated so mesh first, the original translation then the translated one.
+   To allow easier translations for aminations and etc in Unity you can now export your translations to an CSV file. the way the file is formatted is mesh/object,original,translated so mesh first, the original translation then the translated one.
 
    ![Screenshot 2024-03-04 201704](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/assets/104736380/ad61a042-7bbb-42e8-b9b8-e3b25460dc63)
 
-   #### Export Shape Keys Translations CSV 
-   As default this is unchecked, however when checked it will export a CSV file whenever the user translates shapekeys to an CSV file located in your documents - Cats. 
+   #### Export Translations to CSV 
+   As default this is unchecked, however when checked it will export a CSV file whenever the user translates anything to an CSV file located in your documents - Cats. 
 
   #### Custom CSV Export Location
   This allows the user to select an custom CSV export location.
+   </details>
+- <details><summary>Remove Rigid Bodies and Join Global</summary>
+   
+   ### Remove Rigid Bodies and Join Global
+   
+   By default this is checked, when doing any action in Cats it will automaticlly remove Rigid Bodies and joints, this is due to a blender issue which will break them if there are not in the view_layer. However this create an issue for MMD users, therefor when unchecked it will not remove any Rigid Bodies or Joints anymore.
+
+   Please note this does not effect custom armature creation as this will still remove Rigid Bodies and Joints as there will not be merged when merging armatures.
    </details>
