@@ -3,14 +3,14 @@
 This is the current policy regarding the un-official cats support for blender.
 ### Latest versions of Blender.
 |Version: |Policy: |End Of Life Date/ Notes:
-|--|--|--|--|
+|--|--|--|
 | 3.6 LTS | We currently Fully Support Blender 3.6 LTS and it will be given priority unto the next LTS version come out. All 3.6 versions number will be under 3.6.x.x. | 3 months after 4.2 LTS release.
 | 4.2 LTS | Not Supported As 4.2 is in very early Alpha, I will look into providing a update nearer the release of 4.2 which is due to be released in July, therefor I most likely have an beta of cats ready for the end of June. | Not even out yet.
 | 4.1 | The 4.1 branch has basic support for blender 4.1, the current 4.1 dev branch may contain further fixes and updates. However this version is not the priority and won't be given any priority unto the Blender 4.2 LTS releases later this year. Please note this version may have issues as MMD tools which cats uses has not fully been updated to blender 4.0 and won't be unto the 4.2 LTS. All 4.1 versions number will be under 4.1.x.x | 1 month after 4.2 LTS Release. |
 
 #### Approaching End Of Life:
 |Version: |Policy: |End Of Life Date | Notes:
-|--|--|--|
+|--|--|--|--|
 | 4.0 | The 4.0 branch has basic support for blender 4.0, the current 4.0 dev branch may contain further fixes and updates. However this version is not the priority and won't be given any priority unto the Blender 4.2 LTS releases later this year. Please note this version may have issues as MMD tools which cats uses has not fully been updated to blender 4.0 and won't be unto the 4.2 LTS. All blender 4.0 releases will be released under version number 4.0.x.x. | 19/04/2024. | Blender 4.0 Cats is approaching EOL, this means after the 19/04/2024 no more updates will be provided. 
 
 #### Further notes about blender 4.0 and 4.1:
