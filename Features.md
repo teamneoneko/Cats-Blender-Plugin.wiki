@@ -17,7 +17,11 @@
        - FBX: .fbx
        - DAE: .dae 
        - ZIP: .zip"
-   - Exports a model as an .fbx with the optimal settings
+   
+   - Exports a model as to an selected type.
+     - Supported types:
+       - FBX for Unity or can be used in other engines.
+       - Resonite, Exports as a GLTF, ensure your model is to scale in blender and import as meters in Resonite.  
 
    #### Join all meshes
    - Join all meshes together.
