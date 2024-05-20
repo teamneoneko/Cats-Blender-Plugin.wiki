@@ -20,6 +20,7 @@ Blender 4.0 and 4.1 IS NOT my priority and I will not fix things for 4.0 and 4.1
 
 |Version|Policy
 |--|--|
+| 4.0 | No longer supported, the last version to support this version of blender was [4.0.5.2 https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/releases/tag/4.0.5.2 ](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/releases/tag/4.0.5.2)|
 | 3.3, 3.4 and 3.5 | No longer supported, the last version to support these versions of blender is 0.40.0 https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/releases/tag/0.40.0 |
 | 3.2 and below | No longer supported, the last version to support these versions is 0.30.0 however this may have issues on 2.8, please use the official version of cats for 2.8. https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/releases/tag/0.30.0|
 |2.79|Even the official cats has not worked on this version of Blender properly for a long time, we do not support this version, please use an older version of the official cats for this version of blender. |
