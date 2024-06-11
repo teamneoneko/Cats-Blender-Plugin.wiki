@@ -5,7 +5,7 @@ This is the current policy regarding the un-official cats support for blender.
 |Version: |Policy: |End Of Life Date/ Notes:
 |--|--|--|
 | 3.6 LTS | We currently Fully Support Blender 3.6 LTS and it will be given priority unto the next LTS version come out. All 3.6 versions number will be under 3.6.x.x. | 3 months after 4.2 LTS release. Currently the set end of life date is 16/10/2024.
-| 4.2 LTS | The 4.2 branch has basic support for blender 4.1, the current 4.2 dev branch may contain further fixes and updates. Please note this version may have issues as MMD tools which cats uses has not fully been updated to blender 4.2 but as soon as MMD Tools updates for Blender 4.2 we will ensure we update our local version as well. All blender 4.2 releases will be released under version number 4.2.x.x.  | Blender 4.2 is currently in Alpha, therefor so is the cats version for 4.2.
+| 4.2 LTS | We currently have an Alpha version for Blender 4.2 out, the current 4.2 dev branch may contain further fixes and updates. Please note this version may have issues as MMD tools which cats uses has not fully been updated to blender 4.2 but as soon as MMD Tools updates for Blender 4.2 we will ensure we update our local version as well. All blender 4.2 releases will be released under version number 4.2.x.x.  | Blender 4.2 is currently in Alpha, therefor so is the cats version for 4.2.
 
 #### Approaching End Of Life:
 |Version: |Policy: |End Of Life Date | Notes:
