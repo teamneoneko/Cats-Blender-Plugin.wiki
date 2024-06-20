@@ -8,11 +8,11 @@
    - You may need to restart blender first for all functions to work.
 - Note to Windows Store users: Though Cats seems to work on Windows Store these days no support will be given if there are any issues as the Unofficial cats does not support Windows store due to issues Windows Store versions of Blender have given in the past. 
 
+
+**IMPORTANT:** If you have uninstalled the Official Cats version and then Installed our Unofficial version please ensure you restart blender or you will get errors. This is because the Official Cats does not disable itself correctly unto you restart blender.
+
 You can find the development version for Blender 3.6 [here](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/tree/blender-36-dev).
 You can find the development version for Blender 4.0 [here](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/tree/blender-40-dev).
-
-#### Notes for Blender 4.0 and 4.1 users:
-Though we have updated cats to blender 4.0 and 4.1, please note there are still some issues with MMD Tools which may break some plugin functionality, this is not a cats issue so please redirect those issues to MMD Tools. Blender 4.0 and 4.1 is not our priority and will be behind the blender 3.6 version. We HIGHLY recommend using blender 3.6 for the time being unless you REALLY need the new features in 4.0 and 4.1, which if your just making VRChat models or doing MMD stuff you most likely don't.
 
 ![](https://i.imgur.com/LsEDL6q.gif)
 
