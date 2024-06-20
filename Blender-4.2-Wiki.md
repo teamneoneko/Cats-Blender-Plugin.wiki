@@ -1,6 +1,6 @@
 Welcome to the Cats-Blender-Plugin-Unofficial- wiki! For Blender 4.2
 
-This wiki is aimed at Blender 4.2, if you are using and older version of Blender click here.
+This wiki is aimed at Blender 4.2, if you are using and older version of Blender [click here](https://github.com/teamneoneko/Cats-Blender-Plugin-Unofficial-/wiki/Blender-3.6-%E2%80%90-4.1-Wiki).
 
 1. [Requirements](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/wiki/Requirements)
 2. [Blender Version Support Policies](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/wiki/Blender-Version-Support-Policies)
