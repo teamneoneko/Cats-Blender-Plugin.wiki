@@ -12,7 +12,8 @@
 **IMPORTANT:** If you have uninstalled the Official Cats version and then Installed our Unofficial version please ensure you restart blender or you will get errors. This is because the Official Cats does not disable itself correctly unto you restart blender.
 
 You can find the development version for Blender 3.6 [here](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/tree/blender-36-dev).
-You can find the development version for Blender 4.0 [here](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/tree/blender-40-dev).
+You can find the development version for Blender 4.1 [here](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/tree/blender-41-dev).
+You can find the development version for Blender 4.2 [here](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/tree/blender-42-dev).
 
 ![](https://i.imgur.com/LsEDL6q.gif)
 
