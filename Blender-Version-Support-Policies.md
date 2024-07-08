@@ -4,16 +4,14 @@ This is the current policy regarding the un-official cats support for blender.
 ### Latest versions of Blender.
 |Version: |Policy: |End Of Life Date/ Notes:
 |--|--|--|
-| 3.6 LTS | We currently Fully Support Blender 3.6 LTS and it will be given priority unto the next LTS version come out. All 3.6 versions number will be under 3.6.x.x. | 3 months after 4.2 LTS release. Currently the set end of life date is 16/10/2024.
 | 4.2 LTS | We currently have an Beta version for Blender 4.2 out, the current 4.2 dev branch may contain further fixes and updates. Please note this version may have issues as MMD tools which cats uses has not fully been updated to blender 4.2 but as soon as MMD Tools updates for Blender 4.2 we will ensure we update our local version as well. All blender 4.2 releases will be released under version number 4.2.x.x.  | Blender 4.2 is currently in Beta, therefor so is the cats version for 4.2.
 
 #### Approaching End Of Life:
 |Version: |Policy: |End Of Life Date | Notes:
 |--|--|--|--|
+| 3.6 LTS | We currently Fully Support Blender 3.6 LTS and it will be given priority unto the next LTS version come out. All 3.6 versions number will be under 3.6.x.x. | 16/10/2024. | Blender 3.6 Cats is approaching EOL, this means after the 16/10/2024 no further updates will be provided. 
 | 4.1 | The 4.1 branch has basic support for blender 4.1, the current 4.1 dev branch may contain further fixes and updates. However this version is not the priority and won't be given any priority unto the Blender 4.2 LTS releases later this year. Please note this version may have issues as MMD tools which cats uses has not fully been updated to blender 4.1 and won't be unto the 4.2 LTS. All blender 4.1 releases will be released under version number 4.1.x.x. | 16/08/2024. | Blender 4.1 Cats is approaching EOL, this means after the 16/08/2024 no more updates will be provided.
 
-#### Further notes about blender 4.0 and 4.1:
-Blender 4.0 and 4.1 IS NOT my priority and I will not fix things for 4.0 and 4.1 as a priority this means fixes and update for 4.0 and 4.1 could take several weeks. Also I will not backport fixes or changes from 3.6 when I release an 3.6 update, most fixes/ changes will be done via a big bulk update later on for 4.0 and 4.1.
 
 #### Older Versions of Blender (Do not report issues on these versions).
 
