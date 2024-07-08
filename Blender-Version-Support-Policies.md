@@ -4,7 +4,7 @@ This is the current policy regarding the un-official cats support for blender.
 ### Latest versions of Blender.
 |Version: |Policy: |End Of Life Date/ Notes:
 |--|--|--|
-| 4.2 LTS | We currently have an Beta version for Blender 4.2 out, the current 4.2 dev branch may contain further fixes and updates. Please note this version may have issues as MMD tools which cats uses has not fully been updated to blender 4.2 but as soon as MMD Tools updates for Blender 4.2 we will ensure we update our local version as well. All blender 4.2 releases will be released under version number 4.2.x.x.  | Blender 4.2 is currently in Beta, therefor so is the cats version for 4.2.
+| 4.2 LTS | We currently have an Beta version for Blender 4.2 out, the current 4.2 dev branch may contain further fixes and updates. Please note this version may have issues as MMD tools which cats uses has not fully been updated to blender 4.2 but as soon as MMD Tools updates for Blender 4.2 we will ensure we update our local version as well. All blender 4.2 releases will be released under version number 4.2.x.x.  | Currently set for 3 months after the first stable Avatar Toolkit comes out, this most likely won't be unto Blender 5.0.
 
 #### Approaching End Of Life:
 |Version: |Policy: |End Of Life Date | Notes:
