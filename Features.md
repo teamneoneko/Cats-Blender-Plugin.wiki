@@ -1,4 +1,4 @@
-#### Please note the features list is for the latest LTS blender version that cats support, which is currently blender 3.6.x, some features may not be on older versions of blender or even newer versions of blender as our priority is the latest LTS version. Not a non LTS version of blender like blender 4.0/4.1.
+#### Please note the features list is for the latest LTS blender version that cats support, which is currently blender 4.2.x, some features may not be on older versions of blender or even newer versions of blender as our priority is the latest LTS version. Not a non LTS version of blender like blender 4.0/4.1.
 
 ## Features (Click to Expand)
 
@@ -150,30 +150,6 @@
 
    **Mouth visemes are used to show more realistic mouth movement in-game when talking over the microphone.**
    The script generates 15 shape keys from the 3 shape keys you specified. It uses the mouth visemes A, OH and CH to generate this output.
-   </details>
-
-- <details><summary>Automatic decimation (Legacy) (while keeping shapekeys)</summary>
-
-   ## Decimation
-   #### This feature will soon be a legacy feature in favour of users either using blender built in tools or Tuxedo.
-   ##### You can read more about this feature [here](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/wiki/Decimation).
-
-   ![](https://i.imgur.com/sMWKsv8.png)
-
-   **Decimate your model automatically.**
-
-   ##### Save Decimation
-   - This will only decimate meshes with no shape keys.
-
-   ##### Half Decimation
-   - This will only decimate meshes with less than 4 shape keys as those are often not used.
-
-   ##### Full Decimation
-   - This will decimate your whole model deleting all shape keys in the process.
-
-   ##### Custom Decimation
-   - This lets you choose the meshes and shape keys that should not be decimated.
-
    </details>
 - <details><summary>Creating custom models easily</summary>
 
