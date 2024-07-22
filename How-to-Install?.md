@@ -14,6 +14,7 @@
 **IMPORTANT:** If you have uninstalled the Official Cats version and then Installed our Unofficial version please ensure you restart blender or you will get errors. This is because the Official Cats does not disable itself correctly unto you restart blender.
 
 - You can find the development version for Blender 4.2 [here](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/tree/blender-42-dev).
+- You can find the development version for Blender 4.3 (Note Blender 4.3 is in early Alpha) [here](https://github.com/teamneoneko/Cats-Blender-Plugin-Unofficial-/tree/blender-43-dev)
 
 ![](https://i.imgur.com/GsaF0Gt.png)
 ![](https://i.imgur.com/5WJTv84.png)
