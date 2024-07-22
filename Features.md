@@ -261,9 +261,12 @@
    </details>
 - <details><summary>Repair and Optimise Shapekeys</summary>
 
-  ## Repair Shape Keys Optimise Shapekeys
+  ## Remove, Repair and Optimise Shapekeys
 
-   ![](https://i.imgur.com/xKaCY3u.png)
+   ![](https://i.imgur.com/wAaXsqF.png)
+
+   **Remove Shapekeys**
+   - Attempts to removes shapekeys where no vertex is meaningfully moved
 
    **Repair Shape Keys**
    - Attempts to repair shape keys which can get broken by some blender operations.
