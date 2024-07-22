@@ -1,1 +1,1 @@
-Please do not report any issues for Blender version below 3.6. Cats does work for 4.0 however it is not my current priority so updates for 4.0 could be slow.
+Please do not report any issues for Blender version below 3.6, Blender 4.2 LTS is now supported!
