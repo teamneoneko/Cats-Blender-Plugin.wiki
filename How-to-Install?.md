@@ -18,7 +18,7 @@
 - You can find the development version for Blender 4.2 [here](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/tree/blender-42-dev).
 - You can find the development version for Blender 4.3 (Note Blender 4.3 is in early Alpha) [here](https://github.com/teamneoneko/Cats-Blender-Plugin-Unofficial-/tree/blender-43-dev)
 
-![](https://i.imgur.com/GsaF0Gt.png)
+![](https://i.imgur.com/0QLsmt9.png)
 ![](https://i.imgur.com/5WJTv84.png)
 
 If installed correctly you should see cat's in your 3D View on your side bar (This appears when pressing the N Key on your keyboard). See image below.
