@@ -1,5 +1,7 @@
 ## Installation
 
+### Note to steam users: If you are having crashing issues on Blender 4.2 with Cats, please use blender.org version, I am unsure why but the steam version is causes some issues for some users. 
+
 #### This page has been updated for Blender 4.2, if you are using an older version of Blender [click here](https://github.com/teamneoneko/Cats-Blender-Plugin-Unofficial-/wiki/Older-Blender-Installation) to find out how to install the plugin.
 
 - Download the plugin for your version  of blender: [Cats Blender Plugin](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/releases)
