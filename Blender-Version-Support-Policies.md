@@ -9,14 +9,13 @@ This is the current policy regarding the un-official cats support for blender.
 #### Approaching End Of Life:
 |Version: |Policy: |End Of Life Date | Notes:
 |--|--|--|--|
-| 3.6 LTS | We currently Fully Support Blender 3.6 LTS and it will be given priority unto the next LTS version come out. All 3.6 versions number will be under 3.6.x.x. | 16/10/2024. | Blender 3.6 Cats is approaching EOL, this means after the 16/10/2024 no further updates will be provided. 
-| 4.1 | The 4.1 branch has basic support for blender 4.1, the current 4.1 dev branch may contain further fixes and updates. However this version is not the priority and won't be given any priority unto the Blender 4.2 LTS releases later this year. Please note this version may have issues as MMD tools which cats uses has not fully been updated to blender 4.1 and won't be unto the 4.2 LTS. All blender 4.1 releases will be released under version number 4.1.x.x. | 16/08/2024. | Blender 4.1 Cats is approaching EOL, this means after the 16/08/2024 no more updates will be provided.
-
+| 3.6 LTS | We currently Fully Support Blender 3.6 LTS and it will be given priority unto the next LTS version come out. All 3.6 versions number will be under 3.6.x.x. | 16/10/2024. | Blender 3.6 Cats is approaching EOL, this means after the 16/10/2024 no further updates will be provided. Currently only fixes that are deem critical will be provided unto the EOL.
 
 #### Older Versions of Blender (Do not report issues on these versions).
 
 |Version|Policy
 |--|--|
+| 4.1 | No longer supported, the last version to support this version of blender was [4.1.2.2 https://github.com/teamneoneko/Cats-Blender-Plugin-Unofficial-/releases/tag/4.1.2.2)|
 | 4.0 | No longer supported, the last version to support this version of blender was [4.0.5.2 https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/releases/tag/4.0.5.2 ](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/releases/tag/4.0.5.2)|
 | 3.3, 3.4 and 3.5 | No longer supported, the last version to support these versions of blender is 0.40.0 https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/releases/tag/0.40.0 |
 | 3.2 and below | No longer supported, the last version to support these versions is 0.30.0 however this may have issues on 2.8, please use the official version of cats for 2.8. https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-/releases/tag/0.30.0|
