@@ -2,7 +2,7 @@ Welcome to the Cats-Blender-Plugin-Unofficial- wiki!
 
 #### Current Recommended version of Blender is 4.2, The wiki is based on this version.
 
-#### Current Supported range is 3.6 to 4.2.
+#### Current Supported range is 3.6 to 4.3.
 
 #### Struggling to find the correct version of Cats for your Blender version? then use our website to find the correct version: https://catsblenderplugin.xyz/
 
