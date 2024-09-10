@@ -5,7 +5,7 @@ This is the current policy regarding the un-official cats support for blender.
 |Version: |Policy: |End Of Life Date/ Notes:
 |--|--|--|
 | 4.2 LTS | We currently fully support Blender 4.2 LTS, the current 4.2 dev branch may contain further fixes and updates. All blender 4.2 releases will be released under version number 4.2.x.x.  | Currently set for 3 months after the first stable Avatar Toolkit comes out, this most likely won't be unto Blender 5.0.
-| 4.3 LTS | Currently in Early Alpha for 4.3, the current 4.3 dev is the Alpha. All blender 4.3 releases will be released under version number 4.3.x.x.  | Currently set for 1 months after the first stable Avatar Toolkit comes out, this most likely won't be unto Blender 5.0.
+| 4.3 | Currently in Early Alpha for 4.3, the current 4.3 dev is the Alpha. All blender 4.3 releases will be released under version number 4.3.x.x.  | Currently set for 1 months after the first stable Avatar Toolkit comes out, this most likely won't be unto Blender 5.0.
 
 #### Approaching End Of Life:
 |Version: |Policy: |End Of Life Date | Notes:
