@@ -11,7 +11,7 @@ This is the current policy regarding the un-official cats support for blender.
 |Version: |Policy: |End Of Life Date | Notes:
 |--|--|--|--|
 | 3.6 LTS | We currently Fully Support Blender 3.6 LTS and it will be given priority unto the next LTS version come out. All 3.6 versions number will be under 3.6.x.x. | 16/01/2025. | Blender 3.6 Cats is approaching EOL, this means after the 16/01/2025 no further updates will be provided.
-| 4.1 LTS | We currently Fully Support Blender 4.1 and it will be supported unto blender 4.2 is more stable. All 4.1 versions number will be under 4.1.x.x. | Unto Blender 4.2 is more stable. | Blender 4.1 Cats is approaching EOL, this means no updates will be provided after Blender 4.2 becomes more stable.
+| 4.1 | We currently Fully Support Blender 4.1 and it will be supported unto blender 4.2 is more stable. All 4.1 versions number will be under 4.1.x.x. | Unto Blender 4.2 is more stable. | Blender 4.1 Cats is approaching EOL, this means no updates will be provided after Blender 4.2 becomes more stable.
 
 
 #### Older Versions of Blender (Do not report issues on these versions).
