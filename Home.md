@@ -1,1 +1,1 @@
-The wiki has been moved to our [website](https://catsblenderplugin.xyz/wiki.html).
+This page will be updated soon.
