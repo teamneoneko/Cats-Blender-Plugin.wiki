@@ -35,8 +35,6 @@ Get the latest version of Cats for Blender 5.0+ from:
 5. Navigate to where you downloaded the Cats ZIP file
 6. Select the file and click **Install from Disk**
 
-![Installation Screenshot](https://cdn.neoneko.xyz/catsblenderplugin/website/wikicurrent/install1.png)
-
 ### Step 3: Enable the Extension
 
 After installation, Cats should enable automatically. If it doesn't:
@@ -44,8 +42,6 @@ After installation, Cats should enable automatically. If it doesn't:
 1. Find **'Cats Blender Plugin'** in the extensions list
    - Use the search box to quickly find it by typing "cats"
 2. Enable the extension by checking the box next to its name
-
-![Enable Extension](https://cdn.neoneko.xyz/catsblenderplugin/website/wikicurrent/install2.png)
 
 ### Step 4: Verify Installation
 
@@ -56,8 +52,6 @@ To verify that Cats is installed correctly:
 3. Look for the **'Cats'** tab in the sidebar
 4. Click it to access all Cats tools
 
-![Verify Installation](https://cdn.neoneko.xyz/catsblenderplugin/website/wikicurrent/install3.png)
-
 ## Optional Dependencies
 
 Some features in Cats require additional plugins:
@@ -65,7 +59,7 @@ Some features in Cats require additional plugins:
 ### Material Combiner (for texture atlasing)
 Required for material combining and atlas features.
 - **Download:** [Material Combiner Addon](https://github.com/Grim-es/material-combiner-addon/)
-- **Installation:** Follow the same extension installation process
+- **Installation:** Please download the master branch, released versions are too old and Follow the same extension installation process
 
 ### Immersive Scaler (for scaling tools)
 Required for the Scaling panel features.
@@ -117,4 +111,4 @@ After successful installation:
 
 ---
 
-**Need Help?** Join our Discord community or check the [Troubleshooting](Troubleshooting) page for common issues.
+**Need Help?** Join our (Discord)[ community or check the [Troubleshooting](Troubleshooting) page for common issues.
