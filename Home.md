@@ -54,7 +54,7 @@ Cats is a tool designed to shorten the steps needed to import and optimize model
 
 ## Contributing
 
-We welcome contributions! If you'd like to help improve Cats, please check out our [Contributing Guide](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-Dev/blob/blender-5x-dev/wiki-pages/Contributing.md).
+We welcome contributions! If you'd like to help improve Cats feel free to put a PR in.
 
 ## About This Version
 
