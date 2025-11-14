@@ -50,7 +50,7 @@ Cats is a tool designed to shorten the steps needed to import and optimize model
 
 - **GitHub Repository:** [Cats-Blender-Plugin-Unofficial-](https://github.com/teamneoneko/Cats-Blender-Plugin-Unofficial-/releases)
 - **Website:** [catsblenderplugin.xyz](https://catsblenderplugin.xyz)
-- **Discord:** Join our community for support and discussions
+- **Discord:** [Join](https://discord.neoneko.xyz/) our community for support and discussions
 
 ## Contributing
 
