@@ -1,1 +1,1 @@
-Please do not report any issues for Blender version below 4.5, Blender 5.0 is now supported!
+Please do not report any issues for Blender version below 5.0
