@@ -287,8 +287,3 @@ Maintaining multiple versions:
 - [Settings](Settings) - Update management
 - [FAQ](FAQ) - Common questions
 - [Troubleshooting](Troubleshooting) - Solving issues
-
-**External Resources:**
-- [Blender Download](https://www.blender.org/download/) - Get Blender 5.0
-- [GitHub Releases](https://github.com/Yusarina/Cats-Blender-Plugin-Unofficial-Dev/releases) - All Cats versions
-- [Discord](https://discord.gg/catsblenderplugin) - Community support
