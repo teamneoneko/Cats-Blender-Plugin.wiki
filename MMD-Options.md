@@ -2,9 +2,7 @@
 
 The MMD Options panel provides tools specifically designed for preparing MMD (MikuMikuDance) and VRM models for VRChat.
 
-![MMD Options Panel](https://cdn.neoneko.xyz/catsblenderplugin/website/wiki/303688534-0d74e775-8f19-4481-8407-cd1fd098b243.png)
-
-> ⚠️ **CRITICAL WARNING:** FIX MMD MODEL SHOULD **ONLY** BE USED FOR FRESH MMD/VRM MODELS THAT HAVE **NOT** BEEN SET UP FOR UNITY. 
+> ⚠️ **WARNING:** FIX MMD MODEL SHOULD **ONLY** BE USED FOR FRESH MMD/VRM MODELS THAT HAVE **NOT** BEEN SET UP FOR UNITY. 
 >
 > **DO NOT USE THIS IF:**
 > - Your model was purchased from Gumroad, Booth, or similar stores
