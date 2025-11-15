@@ -66,9 +66,9 @@ The Atlas tab will show different interfaces depending on SMC status:
 
 > ℹ️ Material Combiner (Atlas) is not developed by us. Please report any issues on their GitHub.
 
-> ⚠️ **Troubleshooting:** If materials don't merge properly or textures are missing from the atlas, check the [Material Combiner troubleshooting guide](https://github.com/Grim-es/material-combiner-addon/tree/master?tab=readme-ov-file#after-clicking-save-atlas-to-the-materials-are-simply-merged-or-the-atlas-image-does-not-have-all-the-textures).
+> ⚠️ **Version Compatibility:** Our Material Combiner fork is for **Blender 5.0+**. If you're using Blender 4.x or older, use the [original Material Combiner](https://github.com/Grim-es/material-combiner-addon/) instead.
 
-
+ > ⚠️ **Troubleshooting:** If materials don't merge properly or textures are missing from the atlas, check the [Material Combiner troubleshooting guide](https://github.com/teamneoneko/material-combiner-addon/tree/master?tab=readme-ov-file#after-clicking-save-atlas-to-the-materials-are-simply-merged-or-the-atlas-image-does-not-have-all-the-textures).
 
 ### Benefits of Using Atlas
 

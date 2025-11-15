@@ -58,12 +58,14 @@ Some features in Cats require additional plugins:
 
 ### Material Combiner (for texture atlasing)
 Required for material combining and atlas features.
-- **Download:** [Material Combiner Addon](https://github.com/Grim-es/material-combiner-addon/)
+- **Download:** [Material Combiner Addon](https://github.com/teamneoneko/material-combiner-addon/) (Blender 5.0+)
+- **For Blender 4.x or older:** Use the [original Material Combiner](https://github.com/Grim-es/material-combiner-addon/)
 - **Installation:** Please download the master branch, released versions are too old and Follow the same extension installation process
 
 ### Immersive Scaler (for scaling tools)
 Required for the Scaling panel features.
-- **Download:** [Immersive Scaler](https://github.com/triazo/immersive_scaler)
+- **Download:** [Immersive Scaler](https://github.com/teamneoneko/immersive_scaler) (Blender 5.0+)
+- **For Blender 4.x or older:** Use the [original Immersive Scaler](https://github.com/triazo/immersive_scaler)
 - **Minimum Version:** 0.5.2 or higher (must support Blender 5.0+)
 - **Installation:** Follow the same extension installation process
 
