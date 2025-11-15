@@ -1,6 +1,6 @@
 # Cats Blender Plugin - Wiki
 
-Welcome to the official documentation for the **Unofficial Cats Blender Plugin** for Blender 5.0+!
+Welcome to the official documentation for the **Cats Blender Plugin** for Blender 5.0+!
 
 > **Note:** Cats is currently on life support until Avatar Toolkit is more stable. We will continue pushing updates to Cats but will transition once Avatar Toolkit reaches a stable release.
 
