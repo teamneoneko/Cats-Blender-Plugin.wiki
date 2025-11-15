@@ -320,7 +320,8 @@ Common issues and solutions for Cats Blender Plugin.
 2. **Note:**
    - Material Combiner is a 3rd party plugin
    - Not part of Cats
-   - Check [Material Combiner repo](https://github.com/Grim-es/material-combiner-addon) for help
+   - Our fork is for **Blender 5.0+** only. For Blender 4.x or older, use the [original Material Combiner repo](https://github.com/Grim-es/material-combiner-addon)
+   - Check the appropriate [Material Combiner repo](https://github.com/teamneoneko/material-combiner-addon) for help
 
 ### Atlas Missing Textures
 

@@ -16,8 +16,8 @@ The Scaling panel requires the **Immersive Scaler** plugin to be installed.
 
 ### Immersive Scaler Requirements
 
-- **Minimum Version:** 0.5.2 or higher (Please note, untested on Blender 5.0)
-- **Download:** [Immersive Scaler Repository](https://github.com/triazo/immersive_scaler)
+- **For Blender 5.0+:** Download from [Immersive Scaler Repository](https://github.com/teamneoneko/immersive_scaler) - **Version 1.0.0.0 or higher**
+- **For Blender 4.x or older:** Use the [original Immersive Scaler](https://github.com/triazo/immersive_scaler) - **Version 0.5.2 or higher**
 
 ---
 
@@ -135,7 +135,7 @@ Once Immersive Scaler is installed and active, you'll have access to:
 For detailed information about using Immersive Scaler features:
 
 1. Install and enable Immersive Scaler
-2. Visit the [Immersive Scaler Repository](https://github.com/triazo/immersive_scaler) for documentation
+2. Visit the [Immersive Scaler Repository](https://github.com/teamneoneko/immersive_scaler) for documentation
 3. Check the repository's wiki for tutorials
 4. Explore the tool's interface in Blender
 
@@ -259,5 +259,5 @@ Using [Quick Access](Quick-Access) export:
 - [Troubleshooting](Troubleshooting) - Scale issues
 
 **External Resources:**
-- [Immersive Scaler Repository](https://github.com/triazo/immersive_scaler) - Detailed documentation
+- [Immersive Scaler Repository](https://github.com/teamneoneko/immersive_scaler) - Detailed documentation
 - [VRChat Avatar Scaling Guidelines](https://docs.vrchat.com/docs/avatar-scaling)
