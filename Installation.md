@@ -2,6 +2,8 @@
 
 This guide will help you install Cats Blender Plugin for Blender 5.0+.
 
+#### If you been told to follow these intructions and have clearly not, your issue will be closed, no if's and no but's.
+
 ## Requirements
 
 ### Required Software
