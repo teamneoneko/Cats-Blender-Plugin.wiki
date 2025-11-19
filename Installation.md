@@ -26,7 +26,7 @@ Get the latest version of Cats for Blender 5.0+ from:
 
 > 📝 **Important:** Download the ZIP file and **do NOT extract it**. Blender's extension system requires the original ZIP file.
 
-> 📝 **Important:** Ensure you Don't have the Original Cats Blender Plugin Installed, both plugins conflict with each other. Ensure to restart Blender if you did have other versions of Cats Installed before hand.
+> 📝 **Important:** Ensure you **DON'T** have the original Cats Blender Plugin Installed, both plugins conflict with each other. Ensure to restart Blender if you did have other versions of Cats Installed before hand.
 
 ### Step 2: Install via Blender's Extension System
 
