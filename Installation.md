@@ -21,7 +21,7 @@ This guide will help you install Cats Blender Plugin for Blender 5.0+.
 ### Step 1: Download Cats Blender Plugin
 
 Get the latest version of Cats for Blender 5.0+ from:
-- **Official Website:** [catsblenderplugin.xyz](https://catsblenderplugin.xyz)
+- **Official Website:** [catsblenderplugin.xyz](https://cats.neoneko.xyz/)
 - **GitHub Releases:** [Latest Release](https://github.com/teamneoneko/Cats-Blender-Plugin-Unofficial-/releases)
 
 > 📝 **Important:** Download the ZIP file and **do NOT extract it**. Blender's extension system requires the original ZIP file.
