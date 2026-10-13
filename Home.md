@@ -1,5 +1,45 @@
 # Cats Blender Plugin - Wiki
 
+
+> [!IMPORTANT]
+> ## 🚨 CATS BLENDER PLUGIN HAS MOVED TO NEONEKO FORGEJO
+>
+> **THIS GITHUB REPOSITORY IS NO LONGER MAINTAINED.**
+>
+> Cats Blender Plugin has **NOT** been discontinued. However, all development, maintenance, updates, releases, and support have permanently moved to our self-hosted **NeoNeko Forgejo** instance.
+>
+> ### ➡️ [VISIT THE OFFICIAL CATS BLENDER PLUGIN REPOSITORY](https://git.neoneko.org/NeoNeko/Cats-Blender-Plugin)
+>
+> **What does this mean?**
+>
+> - ❌ **GitHub is no longer maintained.** No further updates, fixes, or releases will be published here.
+> - ❌ **GitHub issues and pull requests are no longer monitored.** Please do not submit new issues or contributions here.
+> - ❌ **The code and releases on GitHub are outdated.** Do not use this repository for new installations.
+> - ✅ **Cats Blender Plugin is still actively maintained.** Development continues on NeoNeko Forgejo.
+> - ✅ **All new releases and updates are published exclusively on Forgejo.**
+> - ✅ **Bug reports, feature requests, and contributions are handled through Forgejo.**
+> - ✅ **Documentation and project information are maintained on Forgejo.**
+>
+> **This wiki is kept for older versions of Cats**
+> **Official Repository:** https://git.neoneko.org/NeoNeko/Cats-Blender-Plugin
+
+---
+
+## Official Project Links
+
+| Resource | Link |
+|---|---|
+| **Official Repository** | [NeoNeko Forgejo](https://git.neoneko.org/NeoNeko/Cats-Blender-Plugin) |
+| **Latest Releases / Downloads** | [Forgejo Releases](https://git.neoneko.org/NeoNeko/Cats-Blender-Plugin/releases) |
+| **Bug Reports / Feature Requests** | [Forgejo Issues](https://git.neoneko.org/NeoNeko/Cats-Blender-Plugin/issues) |
+| **Contributions / Pull Requests** | [Forgejo Pull Requests](https://git.neoneko.org/NeoNeko/Cats-Blender-Plugin/pulls) |
+| **Documentation / Wiki** | [Forgejo Wiki](https://git.neoneko.org/NeoNeko/Cats-Blender-Plugin/wiki) |
+| **NeoNeko Website** | [neoneko.org](https://neoneko.org/) |
+
+---
+
+
+
 Welcome to the official documentation for the **Cats Blender Plugin** for Blender 5.0+!
 
 > **Note:** Cats is currently on life support until Avatar Toolkit is more stable. We will continue pushing updates to Cats but will transition once Avatar Toolkit reaches a stable release.
