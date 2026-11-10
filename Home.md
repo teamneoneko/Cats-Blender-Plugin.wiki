@@ -2,26 +2,26 @@
 
 
 > [!IMPORTANT]
-> ## 🚨 CATS BLENDER PLUGIN HAS MOVED TO NEONEKO FORGEJO
+> ## 📦 CATS BLENDER PLUGIN IS NOW ARCHIVED
 >
-> **THIS GITHUB REPOSITORY IS NO LONGER MAINTAINED.**
+> **Version 5.3.1.0 is the final release of Cats Blender Plugin.**
 >
-> Cats Blender Plugin has **NOT** been discontinued. However, all development, maintenance, updates, releases, and support have permanently moved to our self-hosted **NeoNeko Forgejo** instance.
+> After twelve years, Yusarina is stepping away from VRChat and social VR, and that includes Cats. There will be no further updates, fixes or releases from NeoNeko.
 >
-> ### ➡️ [VISIT THE OFFICIAL CATS BLENDER PLUGIN REPOSITORY](https://git.neoneko.org/NeoNeko/Cats-Blender-Plugin)
+> **Read the announcement:** [Stepping away from VRChat and social VR](https://yusarina.dev/blog/stepping-away-from-vrchat)
 >
 > **What does this mean?**
 >
-> - ❌ **GitHub is no longer maintained.** No further updates, fixes, or releases will be published here.
-> - ❌ **GitHub issues and pull requests are no longer monitored.** Please do not submit new issues or contributions here.
-> - ❌ **The code and releases on GitHub are outdated.** Do not use this repository for new installations.
-> - ✅ **Cats Blender Plugin is still actively maintained.** Development continues on NeoNeko Forgejo.
-> - ✅ **All new releases and updates are published exclusively on Forgejo.**
-> - ✅ **Bug reports, feature requests, and contributions are handled through Forgejo.**
-> - ✅ **Documentation and project information are maintained on Forgejo.**
+> - ✅ **This GitHub repository now holds the final Cats code**, so anyone can easily fork it and carry the project on.
+> - ✅ **Cats is MIT licensed.** You are free to fork it, change it and publish your own version.
+> - ✅ **The final release, the documentation and the built-in updater keep working.** NeoNeko Git stays online.
+> - ❌ **No new features, fixes or releases** will be made by NeoNeko.
+> - ❌ **Issues and pull requests are not accepted**, here or on NeoNeko Git. Please do not open them.
+> - ❌ **No support is provided** for Cats any more.
 >
-> **This wiki is kept for older versions of Cats**
-> **Official Repository:** https://git.neoneko.org/NeoNeko/Cats-Blender-Plugin
+> **Want Cats to keep going?** [Fork this repository](https://github.com/teamneoneko/Cats-Blender-Plugin/fork) and see [Forking Cats](#forking-cats) below.
+> = Please see the latest wiki: https://git.neoneko.org/NeoNeko/Cats-Blender-Plugin/wiki
+---
 
 ---
 
